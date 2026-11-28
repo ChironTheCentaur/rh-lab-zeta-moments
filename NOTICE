@@ -1,0 +1,15 @@
+ZetaMoments (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (ZetaMomentsFC/, LeanClassics/, ZetaMoments.lean, check.py, AxiomAudit.lean,
+PlantedSorry.lean, controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The definition `moment` and the statements of `moment_isEquiv₁` (ZetaMomentsFC/Main.lean) and `moment_isEquiv₂`
+(ZetaMomentsFC/Ingham.lean) are copied verbatim from
+google-deepmind/formal-conjectures (FormalConjectures/Paper/RiemannZetaMoments.lean, commit ea8e3e19), Copyright
+The Formal Conjectures Authors, licensed under the Apache License, Version 2.0.
+
+Zeta23/ is a subset of zeta-23-lean, Copyright 2026 Anthropic, PBC, licensed under the Apache License, Version 2.0
+(LICENSE.zeta23, NOTICE.zeta23), as ported to Lean v4.35.0 / Mathlib 56a005855ea1. It is not relicensed.
+
+Mathlib and the Lean toolchain packages are fetched at build time and are not included.

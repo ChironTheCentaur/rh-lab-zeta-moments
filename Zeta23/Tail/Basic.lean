@@ -13,7 +13,12 @@ SPDX-License-Identifier: Apache-2.0
 /-
 Zeta23/Tail/Basic.lean — shared elementary definitions for prop:tail (the paper §4.2).
 -/
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+
+@[expose] public section
 
 noncomputable section
 

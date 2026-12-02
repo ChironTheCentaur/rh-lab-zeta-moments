@@ -18,8 +18,13 @@ All four fields of Zeta23.ZetaSeam are theorems of Mathlib:
                                  riemannZeta_conj + functional equation at the analyticOrderAt level).
 Hence the abstract ZeroConfig of ζ's nontrivial zeros and [eq:trivialchain] are hypothesis-free.
 -/
-import Zeta23.Statement.Seam
-import Zeta23.ZetaReflect
+module
+
+public import Zeta23.Statement.Seam
+public import Zeta23.ZetaReflect
+
+
+@[expose] public section
 
 noncomputable section
 

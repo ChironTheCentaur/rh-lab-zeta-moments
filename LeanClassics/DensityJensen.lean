@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityJensen.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib.Analysis.Complex.JensenFormula
-import Zeta23.Statement
+module
+
+public import Mathlib.Analysis.Complex.JensenFormula
+public import Zeta23.Statement
+
+
 
 /-!
 # Jensen's formula as a zero count bounded by a circle average
@@ -19,6 +23,8 @@ Mathlib's, from `AnalyticOnNhd.circleAverage_log_norm`).
 `sum_zeroMult_le_finsum_divisor`: a finite set of points of `|z − c| ≤ r` carries at most the
 divisor's total mass, with `zeroMult = (analyticOrderAt riemannZeta ·).toNat` (zeta23).
 -/
+
+@[expose] public section
 
 open Filter MeromorphicOn MeasureTheory Metric Real Set
 

@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/InghamReduction.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.Main
-import LeanClassics.ZetaFourthMoment
+module
+
+public import ZetaMomentsFC.Main
+public import LeanClassics.ZetaFourthMoment
+
+
 
 /-!
 # Rung 1 reduction for Ingham's fourth moment (`RiemannZetaMoments.moment_isEquiv₂`)
@@ -27,6 +31,8 @@ Proves unconditionally here:
 * `moment_isEquiv₂_of_hypotheses_aux`: dyadic telescoping against the exact antiderivative of `(log t)⁴`
   yields `RiemannZetaMoments.moment 2 ~[atTop] fun T ↦ (1 / (2 * π ^ 2)) * T.log ^ 4`.
 -/
+
+@[expose] public section
 
 open Complex Filter Real Set MeasureTheory
 open scoped Asymptotics Nat

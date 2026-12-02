@@ -17,9 +17,14 @@ Landau's lemma (Borel–Carathéodory + Jensen route; Mathlib: Analysis/Complex/
 JensenFormula): zero counts and the partial-fraction expansion of f'/f on disks, specialized to ζ.
 `zeta_local_zero_count` is consumed downstream as `RiemannVonMangoldt.local_count`.
 -/
-import Zeta23.RvM.ZetaGrowth
-import Zeta23.FromPNTPlus.StrongPNTPrefix
-import Zeta23.Statement
+module
+
+public import Zeta23.RvM.ZetaGrowth
+public import Zeta23.FromPNTPlus.StrongPNTPrefix
+public import Zeta23.Statement
+
+
+@[expose] public section
 
 noncomputable section
 

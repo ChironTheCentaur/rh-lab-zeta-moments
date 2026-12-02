@@ -38,14 +38,19 @@ Hypotheses taken (all proved elsewhere in the repository; none are Lean axioms):
   Zeta23.Params.norm_phiHat_sub_I_mul_le (Taper.lean), with C₁ := P.C1 T = ‖φ″‖₁;
 * hEt/hEh — Hermitian-ness of Ẽ, Ê (from the ρ ↦ 1−ρ̄ symmetry).
 -/
-import Zeta23.Defs
-import Zeta23.Assembly.Inputs
-import Zeta23.Tail.Basic
-import Zeta23.Tail.Grid
-import Zeta23.Tail.Count
-import Zeta23.Tail.RankOne
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Order.Filter.AtTopBot.Field
+module
+
+public import Zeta23.Defs
+public import Zeta23.Assembly.Inputs
+public import Zeta23.Tail.Basic
+public import Zeta23.Tail.Grid
+public import Zeta23.Tail.Count
+public import Zeta23.Tail.RankOne
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Order.Filter.AtTopBot.Field
+
+
+@[expose] public section
 
 noncomputable section
 

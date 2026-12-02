@@ -15,7 +15,11 @@ SPDX-License-Identifier: Apache-2.0
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
   Bracketed labels ([prop:cross], [eq:Msplit], …) and section numbers (§5.4, …) refer to that paper.
 -/
-import Zeta23.Defs
+module
+
+public import Zeta23.Defs
+
+
 
 /-!
 # Statement of the trace bounds of Theorem [thm:traces]
@@ -37,6 +41,8 @@ prove it.
 * Nothing else lives in this file; the genuine hypotheses are kept separately in
   `Hypotheses.lean`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

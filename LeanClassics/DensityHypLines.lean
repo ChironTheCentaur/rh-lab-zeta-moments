@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypLines.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.Convexity
-import LeanClassics.DensityHypThree
-import LeanClassics.DensityHypMV
-import LeanClassics.DensityHypJensen
+module
+
+public import LeanClassics.Convexity
+public import LeanClassics.DensityHypThree
+public import LeanClassics.DensityHypMV
+public import LeanClassics.DensityHypJensen
+
+
 
 /-!
 # The Gaussian-weighted mollified zeta function on two vertical lines
@@ -26,6 +30,8 @@ Mathlib's `(s − 1)ζ(s)`), equals `(s − 1) f_N(s) G(s)` for `s ≠ 1`, and i
 The Gaussian absorbs polynomial growth through `gauss_poly_le`:
 `(B + |v|)^k e^{−cv²/W²} ≤ e^{k²/(4c)} (B + W)^k`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter MeasureTheory
 

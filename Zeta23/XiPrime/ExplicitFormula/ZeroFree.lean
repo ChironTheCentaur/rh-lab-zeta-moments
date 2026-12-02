@@ -41,13 +41,18 @@ ROUTE (Hadamard-free; no product formula for ξ is used).  Fix s with ξ(s) ≠ 
 (5) For σ ≥ 1 every term is > 0 (β < 1) and a zero exists (Riemann–von Mangoldt), so Re ξ′/ξ(s) > 0 and
     ξ′(s) = ξ(s)·ξ′/ξ(s) ≠ 0; σ ≤ 0 follows from ξ′(1−s) = −ξ′(s) (Seam.xiDeriv_one_sub).
 -/
-import Zeta23.XiPrime.ExplicitFormula
-import Zeta23.WeilEF.ZeroSumLimit
-import Zeta23.GammaFacts.StirlingVert
-import Zeta23.GammaFacts.Series
-import Zeta23.GammaFacts.Complete
-import Zeta23.RvM.Statement
-import Zeta23.Assembly
+module
+
+public import Zeta23.XiPrime.ExplicitFormula
+public import Zeta23.WeilEF.ZeroSumLimit
+public import Zeta23.GammaFacts.StirlingVert
+public import Zeta23.GammaFacts.Series
+public import Zeta23.GammaFacts.Complete
+public import Zeta23.RvM.Statement
+public import Zeta23.Assembly
+
+
+@[expose] public section
 
 open scoped BigOperators ComplexConjugate
 open Complex MeasureTheory Set Filter Topology Asymptotics

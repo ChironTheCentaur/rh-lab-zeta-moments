@@ -18,10 +18,15 @@ v4.29.0 port (commit 10e1218932db7e2432aa5881d750acb819e91f19) when the project
 moved to Lean v4.32.2 / Mathlib 905b95818eb32af7874a58b427f50c1711a5e96c.
 Modified 2026 by Anthropic PBC.
 -/
-import Mathlib.Analysis.Complex.Convex
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Analysis.Normed.Order.Lattice
-import Mathlib.Order.Interval.Set.Monotone
+module
+
+public import Mathlib.Analysis.Complex.Convex
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Order.Lattice
+public import Mathlib.Order.Interval.Set.Monotone
+
+
+@[expose] public section
 
 open Complex Set Topology
 

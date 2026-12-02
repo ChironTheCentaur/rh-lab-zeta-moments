@@ -30,13 +30,18 @@ Mathlib's Poisson summation `Real.tsum_eq_tsum_fourier_of_rpow_decay_of_summable
 (Σ_k G(k) = Σ_n 𝓕G(n)) then gives the claim; summability of n ↦ φ̂(τ−τ_n)φ̂(τ'−τ_n) comes from
 the decay |φ̂(r)| ≪ (1+r²)⁻¹, i.e. [eq:hfbound]/[eq:psidef].
 -/
-import Mathlib.Analysis.Fourier.PoissonSummation
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.MeasureTheory.Integral.Prod
-import Zeta23.Defs
-import Zeta23.Poisson.PaperFT
-import Zeta23.Taper.Strip
-import Zeta23.Taper.Fourier
+module
+
+public import Mathlib.Analysis.Fourier.PoissonSummation
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Zeta23.Defs
+public import Zeta23.Poisson.PaperFT
+public import Zeta23.Taper.Strip
+public import Zeta23.Taper.Fourier
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology Asymptotics
 open scoped FourierTransform

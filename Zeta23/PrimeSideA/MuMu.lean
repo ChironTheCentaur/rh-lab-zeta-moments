@@ -24,8 +24,13 @@ Paper proof, as implemented here:
       |∫_{I∖Ix} μ²| ≤ l²·|x|   (vol(I∖Ix) = min(|x|,T));
   * ∫Φ²|x| ≤ 8 + 8log(cϱL/4w) ≪ log L  [eq:psiints]  and  ∫Φ²x² ≤ 8 + 2(cϱ/w)² = O(1).
 -/
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PrimeSideB.PPKernel
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PrimeSideB.PPKernel
+
+
+@[expose] public section
 
 noncomputable section
 

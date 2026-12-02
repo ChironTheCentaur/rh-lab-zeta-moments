@@ -21,9 +21,14 @@ Here τ_k := T + k h [eq:fk], h := 2π/L, d := ⌊T/h⌋ so that τ_0,…,τ_{d�
 We prove the pure inequality ∑_{k<d} |γ − τ_k|⁻⁴ ≤ L·D⁻³ (the constant C₁²X^{1/2} is
 threaded in Zeta23/Tail.lean), replacing the integral comparison by a telescoping sum.
 -/
-import Zeta23.Tail.Basic
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import Zeta23.Tail.Basic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Algebra.BigOperators.Fin
+
+
+@[expose] public section
 
 noncomputable section
 

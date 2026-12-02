@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypMV.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityMV
-import LeanClassics.DensityHypRight
+module
+
+public import LeanClassics.DensityMV
+public import LeanClassics.DensityHypRight
+
+
 
 /-!
 # Mean square of the mollifier on a vertical line
@@ -17,6 +21,8 @@ import LeanClassics.DensityHypRight
 `integral_norm_sq_moll_le`: for `σ > 1/2` there is `C` with
 `∫_a^b |M_N(σ + it)|² dt ≤ C (b − a) + 52 N` for every `N` and `a ≤ b`.
 -/
+
+@[expose] public section
 
 open Complex Real Set
 

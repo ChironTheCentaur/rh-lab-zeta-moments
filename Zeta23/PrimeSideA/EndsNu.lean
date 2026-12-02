@@ -26,7 +26,12 @@ Zeta23 — [lem:ends], the two one-dimensional ν-weighted ψ estimates feeding 
 Here ψ = `psiA cϱ p` [eq:psidef], B = `B` = l + 4√X and `NuBound p` = [eq:Bdef]
 (discharged by nuX_abs_le), all from Zeta23/PrimeSideA/EndsCore.lean.
 -/
-import Zeta23.PrimeSideA.EndsWeighted
+module
+
+public import Zeta23.PrimeSideA.EndsWeighted
+
+
+@[expose] public section
 
 noncomputable section
 

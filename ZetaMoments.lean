@@ -1,1 +1,4 @@
-import ZetaMomentsFC
+module
+
+public import ZetaMomentsFC
+

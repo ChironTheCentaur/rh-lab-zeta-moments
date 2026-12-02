@@ -32,12 +32,17 @@ Definitions and named propositions only.  Layout:
   §5  the headline sentences as Props (ξ′), with the ε-free certified decimals.
   §6  the Z′ (Hardy) layer: hypotheses + headline Props  [XF′ §9].
 -/
-import Zeta23.XiPrime.Defs
-import Zeta23.Hypotheses
-import Zeta23.PrimeSideTemp
-import Zeta23.LinAlg
-import Mathlib.Order.Filter.AtTopBot.Basic
-import Mathlib.Analysis.Complex.CauchyIntegral
+module
+
+public import Zeta23.XiPrime.Defs
+public import Zeta23.Hypotheses
+public import Zeta23.PrimeSideTemp
+public import Zeta23.LinAlg
+public import Mathlib.Order.Filter.AtTopBot.Basic
+public import Mathlib.Analysis.Complex.CauchyIntegral
+
+
+@[expose] public section
 
 open scoped BigOperators ArithmeticFunction ComplexConjugate
 open Complex MeasureTheory Set Filter RHLinalg

@@ -24,9 +24,14 @@ Sub-file map (umbrella = Zeta23/Taper.lean):
   Fourier — φ̂, Φ real/even/continuous, [eq:PhigA] facts, Plancherel, [eq:Phi2FT]
   Zeta23/Taper.lean — umbrella + the consumer-facing `Params` layer
 -/
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
-import Zeta23.Defs
-import Zeta23.Poisson.PaperFT
+module
+
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+public import Zeta23.Defs
+public import Zeta23.Poisson.PaperFT
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform

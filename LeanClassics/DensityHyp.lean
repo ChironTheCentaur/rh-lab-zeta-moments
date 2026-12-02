@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHyp.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityHypWindow
-import LeanClassics.Corollaries
+module
+
+public import LeanClassics.DensityHypWindow
+public import LeanClassics.Corollaries
+
+
 
 /-!
 # The Lindelöf hypothesis implies the density hypothesis
@@ -28,6 +32,8 @@ The dyadic bound comes from Jensen's formula for `1 − (ζM_N − 1)²` on disc
 mean square of the mollifier (Montgomery–Vaughan), the right-line bound `|ζM_N − 1| ≤ 2N^{3−σ}`, and an
 L² form of Hadamard's three-lines theorem applied to `(s − 1)(ζM_N − 1) exp(((s − 3iT/2)/T)²)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Asymptotics
 open Zeta23

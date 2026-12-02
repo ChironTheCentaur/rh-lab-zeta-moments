@@ -22,10 +22,15 @@ the repository, not paper inputs); (3) states Theorems A, B, C in ε-form (fixed
 constant H(λ), F(λ), then the 2/3, 1/2, 3/4 liminf wrappers via λ → 1⁻);
 (4) proves the sanity anchors connecting to Mathlib's RiemannHypothesis and [eq:trivialchain].
 -/
-import Zeta23.Hypotheses
-import Zeta23.Defs.Counting
-import Mathlib.NumberTheory.LSeries.RiemannZeta
-import Mathlib.Analysis.Analytic.Order
+module
+
+public import Zeta23.Hypotheses
+public import Zeta23.Defs.Counting
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.Analysis.Analytic.Order
+
+
+@[expose] public section
 
 open scoped BigOperators ComplexConjugate
 open Complex Set

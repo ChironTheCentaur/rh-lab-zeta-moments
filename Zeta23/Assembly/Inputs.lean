@@ -15,8 +15,12 @@ SPDX-License-Identifier: Apache-2.0
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
   Bracketed labels ([prop:cross], [eq:Msplit], …) and section numbers (§5.4, …) refer to that paper.
 -/
-import Zeta23.LinAlg
-import Zeta23.Defs
+module
+
+public import Zeta23.LinAlg
+public import Zeta23.Defs
+
+
 
 /-!
 # Interfaces consumed by `Zeta23/Assembly.lean` from `ZeroSide.lean` (prop:block) and `Tail.lean` (prop:tail)
@@ -25,6 +29,8 @@ This small file exists so that `ZeroSide.lean` / `Tail.lean` can *prove*
 `Main.lean`  can plug those proofs into `Assembly.thmA_abstract`.
 Every field is a statement announced by the producing file; docstrings quote the paper labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

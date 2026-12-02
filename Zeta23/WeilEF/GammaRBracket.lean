@@ -20,9 +20,14 @@ from Γℝ(s) = π^{−s/2}Γ(s/2) (Mathlib `Complex.Gammaℝ`), logDeriv Γℝ(
 for re s > 0, and the conjugation symmetry ψ(conj z) = conj ψ(z) (from the partial-fraction
 series Zeta23.DigammaSeries.hasSum_digamma_series).
 -/
-import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
-import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
-import Zeta23.GammaFacts.Series
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Digamma
+public import Zeta23.GammaFacts.Series
+
+
+@[expose] public section
 
 noncomputable section
 

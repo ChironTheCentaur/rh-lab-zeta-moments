@@ -19,16 +19,22 @@ v4.29.0 port (commit 10e1218932db7e2432aa5881d750acb819e91f19) when the project
 moved to Lean v4.32.2 / Mathlib 905b95818eb32af7874a58b427f50c1711a5e96c.
 Modified 2026 by Anthropic PBC.
 -/
-import Batteries.Tactic.Lemma
-import Mathlib.MeasureTheory.Function.Floor
-import Mathlib.MeasureTheory.Order.Group.Lattice
-import Mathlib.NumberTheory.Harmonic.Bounds
-import Mathlib.NumberTheory.LSeries.Nonvanishing
-import Zeta23.FromPNTPlus.Auxiliary
-import Zeta23.FromPNTPlus.Fourier
-import Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
-import Zeta23.FromPNTPlus.EulerMaclaurin
+module
+
+public import Mathlib.Analysis.PSeriesComplex
+public import Batteries.Tactic.Lemma
+public import Mathlib.MeasureTheory.Function.Floor
+public import Mathlib.MeasureTheory.Order.Group.Lattice
+public import Mathlib.NumberTheory.Harmonic.Bounds
+public import Mathlib.NumberTheory.LSeries.Nonvanishing
+public import Zeta23.FromPNTPlus.Auxiliary
+public import Zeta23.FromPNTPlus.Fourier
+public import Zeta23.FromPNTPlus.Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+public import Zeta23.FromPNTPlus.EulerMaclaurin
+
+
+@[expose] public section
 
 set_option lang.lemmaCmd true
 

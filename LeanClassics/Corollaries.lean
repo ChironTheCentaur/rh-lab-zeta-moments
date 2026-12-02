@@ -14,8 +14,13 @@ Corollaries of Riemann–von Mangoldt (LeanClassics.RvM) and zeta23's Theorem A.
 
 Statements use only Mathlib's `riemannZeta`, `analyticOrderAt`, `finsum` and `Set.ncard`.
 -/
-import LeanClassics.RiemannVonMangoldt
-import Zeta23.Unconditional
+module
+
+public import LeanClassics.RiemannVonMangoldt
+public import Zeta23.Unconditional
+
+
+@[expose] public section
 
 open Filter Asymptotics
 open Zeta23

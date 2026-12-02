@@ -27,13 +27,18 @@ Route (never evaluating ζ left of σ = 0.19, so no Stirling is needed):
    (Zeta23.RvM.zeta_growth_right / zeta_lower_bound_two, Zeta23/RvM/ZetaGrowth.lean);
  * |t| < 4 by the finite constant N(−4, 5].
 -/
-import Zeta23.Prelude.InstancePriorities
-import Zeta23.Statement.SeamClosed
-import Zeta23.Defs.Counting
-import Zeta23.FromPNTPlus.StrongPNTPrefix
-import Zeta23.RvM.ZetaGrowth
-import Zeta23.RvM.Halving
+module
 
+public import Zeta23.Prelude.InstancePriorities
+public import Zeta23.Statement.SeamClosed
+public import Zeta23.Defs.Counting
+public import Zeta23.FromPNTPlus.StrongPNTPrefix
+public import Zeta23.RvM.ZetaGrowth
+public import Zeta23.RvM.Halving
+
+
+
+@[expose] public section
 
 open Complex Set Filter Topology Metric
 

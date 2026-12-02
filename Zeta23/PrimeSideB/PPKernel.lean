@@ -14,7 +14,11 @@ SPDX-License-Identifier: Apache-2.0
 Part of the Zeta23 formalization of the paper
 "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideA.Defs
+module
+
+public import Zeta23.PrimeSideA.Defs
+
+
 
 /-!
 # Kernel lemmas for [prop:PP] (§5.4)
@@ -25,6 +29,8 @@ Pure measure-theory / trigonometric-integral / H-MV-application lemmas used by
 * `sqIntegral_shear`: the substitution `τ = τ' + x` on the square `I×I` (§5.4).
 * `intervalIntegral_cos_linear*`: `∫_α^β cos(θt + c) dt` closed forms and the bound `2/|θ|` (§5.4).
 -/
+
+@[expose] public section
 
 noncomputable section
 

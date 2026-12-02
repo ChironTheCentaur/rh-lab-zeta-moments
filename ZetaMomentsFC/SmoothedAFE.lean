@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/SmoothedAFE.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.SmoothedAFEKernel
-import LeanClassics.ZetaSecondMoment
+module
+
+public import ZetaMomentsFC.SmoothedAFEKernel
+public import LeanClassics.ZetaSecondMoment
+
+
 
 /-!
 # Rung 4b (Part 2): `L²([X, 2X])` Smoothed Approximate Functional Equation (`SmoothedZetaSqL2`)
@@ -27,6 +31,8 @@ Splitting `B_main t` at `N₁(X) = ⌊X (log X)^{1/4}⌋₊` and `M(X) = ⌊X²�
    cancellation `(log N₁)⁴ - (log (cutoff X))⁴ = O((log X)³ log(log X))`, yielding
    `o(X (log X)⁴)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology intervalIntegral
 open scoped Asymptotics Nat

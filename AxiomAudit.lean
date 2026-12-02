@@ -1,4 +1,9 @@
-import ZetaMoments
+module
+
+public import ZetaMoments
+
+
+@[expose] public section
 
 #print axioms RiemannZetaMoments.moment_one_eq
 #print axioms RiemannZetaMoments.moment_isEquiv₁

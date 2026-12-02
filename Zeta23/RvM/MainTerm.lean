@@ -29,15 +29,20 @@ Inputs (from other files):
 The assembly is proved once as the constant-parametric `rvM_main_param`; `rvM_main_aux` /
 `rvM_main` are its ∃-corollaries; MainTermExplicit.lean keeps only the numeric inputs and `rvM_main_explicit`.
 -/
-import Zeta23.RvM.Defs
-import Zeta23.RvM.LocalCount
-import Zeta23.Hypotheses
-import Zeta23.WeilEF.XiLogDeriv
-import Zeta23.Analytic.RectangleLogDeriv
-import Zeta23.RvM.GammaSide
-import Zeta23.RvM.Backlund
-import Zeta23.RvM.Fold
-import Zeta23.RvM.NcountWindow
+module
+
+public import Zeta23.RvM.Defs
+public import Zeta23.RvM.LocalCount
+public import Zeta23.Hypotheses
+public import Zeta23.WeilEF.XiLogDeriv
+public import Zeta23.Analytic.RectangleLogDeriv
+public import Zeta23.RvM.GammaSide
+public import Zeta23.RvM.Backlund
+public import Zeta23.RvM.Fold
+public import Zeta23.RvM.NcountWindow
+
+
+@[expose] public section
 
 open Complex MeasureTheory
 

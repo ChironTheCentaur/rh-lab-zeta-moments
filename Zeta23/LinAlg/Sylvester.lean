@@ -17,8 +17,12 @@ were produced first, as a self-contained development (namespace `RHLinalg`) acco
 like all Lean code in this repository, written by Claude, under the direction of the paper's authors — and are
 incorporated here unchanged; they have no upstream outside this project (see README § Provenance and attribution).
 -/
-import Zeta23.LinAlg.HermitianPosPart
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import Zeta23.LinAlg.HermitianPosPart
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+
 
 /-!
 # Sylvester's law of inertia for Hermitian matrices (subspace bound)
@@ -35,6 +39,8 @@ positive-definiteness on `W`. So `(A₊ *ᵥ ·)|_W` is injective, hence
 This is the engine behind `lem:inertia`: pulling back a Hermitian form
 cannot increase its positive index.
 -/
+
+@[expose] public section
 
 noncomputable section
 

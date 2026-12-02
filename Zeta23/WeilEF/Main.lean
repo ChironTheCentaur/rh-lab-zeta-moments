@@ -13,8 +13,13 @@ SPDX-License-Identifier: Apache-2.0
 /-
 Zeta23/WeilEF/Main.lean — Final assembly: EF_lit for the concrete ζ zero configuration.
 -/
-import Zeta23.WeilEF.ZeroSummability
-import Zeta23.WeilEF.FullLineAssembly
+module
+
+public import Zeta23.WeilEF.ZeroSummability
+public import Zeta23.WeilEF.FullLineAssembly
+
+
+@[expose] public section
 
 noncomputable section
 

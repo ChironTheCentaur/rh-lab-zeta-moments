@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/RvMExplicit.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.RiemannVonMangoldt
-import Zeta23.GammaFacts.Complete
+module
+
+public import LeanClassics.RiemannVonMangoldt
+public import Zeta23.GammaFacts.Complete
+
+
 
 /-!
 # An explicit Riemann–von Mangoldt formula for differences of the zero count
@@ -30,6 +34,8 @@ Arbitrary heights follow from zero-free heights by a limit from the right (`even
 
 The constant 110 is crude (Hasanalizade–Shen–Wong 2021 have 0.1038 for `N(T)` itself).
 -/
+
+@[expose] public section
 
 open Filter Topology Complex
 open Zeta23 Zeta23.RvM LeanClassics.RvM

@@ -24,9 +24,14 @@ on the rectangle [−1,2]×[T₁,T₂] at zero-free ordinates, folded onto its r
 ∫_T^{2T} μ = T·ell1 T/(2π) + O(1/T) is GammaFacts.int_mu. The ζ'/ζ part is O(log T)
 (Backlund on the horizontals, |log ζ| ≤ log 3 on σ = 2). Hence: riemannVonMangoldt (hΓ : GammaFacts).
 -/
-import Zeta23.Statement.SeamClosed
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
-import Mathlib.Analysis.Calculus.LogDeriv
+module
+
+public import Zeta23.Statement.SeamClosed
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import Mathlib.Analysis.Calculus.LogDeriv
+
+
+@[expose] public section
 
 open Complex
 

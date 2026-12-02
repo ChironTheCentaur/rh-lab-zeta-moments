@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZeroDensity.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityJensen
-import LeanClassics.DensityMeanSquare
-import LeanClassics.ZetaLowerBound
-import Zeta23.Statement.SeamClosed
+module
+
+public import LeanClassics.DensityJensen
+public import LeanClassics.DensityMeanSquare
+public import LeanClassics.ZetaLowerBound
+public import Zeta23.Statement.SeamClosed
+
+
 
 /-!
 # Bohr–Landau (1914): `N(σ, T) = O(T)` for every `σ > 1/2`
@@ -28,6 +32,8 @@ measure `2h`. Swapping the `t` and `θ` integrals (Fubini on a compact rectangle
 vertical line `Re s = 2 + R cos θ ∈ [1/2 + δ/3, 4]`, where the mean square
 (`integral_norm_sq_zeta_le`) is `O(T)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Metric
 open Zeta23 MeromorphicOn

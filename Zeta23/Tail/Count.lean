@@ -30,11 +30,16 @@ I = [T,2T] (lower side: T−j−1 < γ ≤ T−j, which also covers ALL γ ≤ 0
 2T+j < γ ≤ 2T+j+1), each window weighted by max(D₀, j)⁻³ and counted by the two-sided
 local count ≤ A₀ log(2T+4+j); integrals are replaced by telescoping sums.
 -/
-import Zeta23.Tail.Basic
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Zeta23.Tail.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+
+@[expose] public section
 
 noncomputable section
 

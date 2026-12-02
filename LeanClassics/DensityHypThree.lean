@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypThree.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Hadamard's three-lines theorem for mean squares over a window
@@ -20,6 +24,8 @@ under the integral sign) and bounded on the strip; by Cauchy–Schwarz `|ψ| ≤
 (`Complex.HadamardThreeLines.norm_le_interp_of_mem_verticalClosedStrip'`) at `z = σ` gives
 `S ≤ √(J₁^{1−λ} J₂^λ) √S`. This is the windowed form of the Hardy–Ingham–Pólya convexity of mean values.
 -/
+
+@[expose] public section
 
 open Complex Set MeasureTheory Filter Topology Metric
 

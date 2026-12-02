@@ -41,17 +41,23 @@ Local modifications:
 Modified 2026 by Anthropic PBC.
 -/
 
-import Mathlib.Algebra.Order.Field.GeomSum
-import Mathlib.Analysis.SumIntegralComparisons
-import Mathlib.NumberTheory.Chebyshev
-import Mathlib.NumberTheory.Harmonic.EulerMascheroni
-import Mathlib.NumberTheory.LSeries.RiemannZeta
-import Mathlib.NumberTheory.Harmonic.GammaDeriv
-import Mathlib.Analysis.Asymptotics.Lemmas
-import Mathlib.Algebra.Group.Submonoid.BigOperators
-import Zeta23.FromPNTPlus.EulerMaclaurin
+module
+
+public import Mathlib.Algebra.Order.Floor.Semifield
+public import Mathlib.Algebra.Order.Field.GeomSum
+public import Mathlib.Analysis.SumIntegralComparisons
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.Harmonic.EulerMascheroni
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.NumberTheory.Harmonic.GammaDeriv
+public import Mathlib.Analysis.Asymptotics.Lemmas
+public import Mathlib.Algebra.Group.Submonoid.BigOperators
+public import Zeta23.FromPNTPlus.EulerMaclaurin
 
 
+
+
+@[expose] public section
 
 namespace Mertens
 

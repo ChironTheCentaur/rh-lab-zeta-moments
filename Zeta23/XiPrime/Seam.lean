@@ -27,15 +27,20 @@ ZeroCount/** and ExplicitFormula/** consume:
       Y = (s − 1/2)ζ + s(s−1)/2·(Γℝ′/Γℝ·ζ + ζ′)  (the object every zero-count estimate is about:
       analytic on Re s > 0, same zeros and orders as ξ′ there, polynomial growth).
 -/
-import Zeta23.XiPrime.Statement
-import Zeta23.ZetaReflect
-import Zeta23.RvM.Fold
-import Zeta23.RvM.GammaSide
-import Zeta23.RvM.CountByIntegral
-import Zeta23.WeilEF.Effective
-import Zeta23.Analytic.RectangleLogDeriv
-import Mathlib.Analysis.Complex.CauchyIntegral
-import Mathlib.Analysis.Calculus.Deriv.Shift
+module
+
+public import Zeta23.XiPrime.Statement
+public import Zeta23.ZetaReflect
+public import Zeta23.RvM.Fold
+public import Zeta23.RvM.GammaSide
+public import Zeta23.RvM.CountByIntegral
+public import Zeta23.WeilEF.Effective
+public import Zeta23.Analytic.RectangleLogDeriv
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.Calculus.Deriv.Shift
+
+
+@[expose] public section
 
 open Complex Set Filter Topology
 open scoped ComplexConjugate

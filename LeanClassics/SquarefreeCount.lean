@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SquarefreeCount.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Squarefree numbers: `#{n ≤ N squarefree} = 6N/π² + O(√N)`
@@ -17,6 +21,8 @@ so that `d² ∣ n ↔ d ∣ b`), hence `∑_{n ≤ N} μ(n)² = ∑_{d ≤ √N
 `LSeries_zeta_mul_Lseries_moebius` and `riemannZeta_two`), whose tail beyond `M` is at most `1/M`
 (`tail_le`).
 -/
+
+@[expose] public section
 
 open Real Finset ArithmeticFunction
 open scoped ArithmeticFunction.Moebius

@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/CarlsonMV.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityHypMV
+module
+
+public import LeanClassics.DensityHypMV
+
+
 
 /-!
 # The Dirichlet polynomial `D_N(s) M_X(s) − 1` and its mean square
@@ -21,6 +25,8 @@ import LeanClassics.DensityHypMV
   `∫_a^b |∑_{n<L} c_n (n+1)^{−σ−it}|² dt ≤ (b − a) ∑ |c_n|² (n+1)^{−2σ} + 26 ∑ |c_n|² (n+1)^{−2σ} (n + 2)`
   (`Density.integral_norm_sq_sum_le` with the separations `1/(n + 2)` of `Density.log_sep`).
 -/
+
+@[expose] public section
 
 open Complex Real Set LSeries
 open scoped ArithmeticFunction.Moebius ArithmeticFunction.zeta LSeries.notation

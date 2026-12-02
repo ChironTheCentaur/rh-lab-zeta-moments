@@ -26,9 +26,14 @@ PaperInputs, which every headline theorem takes as an explicit argument, so #pri
 Every field below: docstring = paper label + verbatim paper statement + literature source + any
 deviation in shape (∃-constant form unless the constant is load-bearing).
 -/
-import Zeta23.Defs
-import Mathlib.Analysis.Calculus.ContDiff.Defs
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+module
+
+public import Zeta23.Defs
+public import Mathlib.Analysis.Calculus.ContDiff.Defs
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+
+
+@[expose] public section
 
 open scoped BigOperators ArithmeticFunction ComplexConjugate ContDiff
 open Complex MeasureTheory Set

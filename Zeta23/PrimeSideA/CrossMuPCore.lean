@@ -11,13 +11,19 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.PrimeSideA.Defs
+module
+
+public import Zeta23.PrimeSideA.Defs
+
+
 
 /-!
 # Analytic core of [prop:cross] (i): the double integration by parts for `𝓜[u, cos(·y)]`
 
 See `Zeta23/PrimeSideA/CrossMuP.lean` for the statement of [prop:cross](i) and the paper text.
 -/
+
+@[expose] public section
 
 noncomputable section
 

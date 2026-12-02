@@ -19,9 +19,14 @@ multiplicity-sum conjunct) and the proved local zero count Zeta23.RvM.zetaZeroCo
 (via Zeta23.Tail.LocalCount).  Statement shape (consumed by Contour.lean horizontal_vanish):
 j ≥ 7, σ ∈ [1/2, 2], bound in log((j:ℝ)+3).
 -/
-import Zeta23.WeilEF.Landau
-import Zeta23.RvM.LocalCount
-import Zeta23.Tail
+module
+
+public import Zeta23.WeilEF.Landau
+public import Zeta23.RvM.LocalCount
+public import Zeta23.Tail
+
+
+@[expose] public section
 
 noncomputable section
 

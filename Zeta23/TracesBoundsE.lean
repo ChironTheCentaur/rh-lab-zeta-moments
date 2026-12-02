@@ -15,7 +15,11 @@ SPDX-License-Identifier: Apache-2.0
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
   Bracketed labels ([prop:cross], [eq:Msplit], …) and section numbers (§5.4, …) refer to that paper.
 -/
-import Zeta23.PrimeSideTemp
+module
+
+public import Zeta23.PrimeSideTemp
+
+
 
 /-!
 # [thm:traces] conclusions with an ABSTRACT error rate
@@ -26,6 +30,8 @@ LIGHT file (imports only Zeta23.PrimeSideTemp) so that Zeta23/Assembly.lean can 
 `TracesBounds` (Zeta23/PrimeSideTemp.lean) is the instance `Err := P.calE`, supplied by the paper's route
 (Zeta23/PrimeSideB/Traces.lean via `TracesBounds.toE`).
 -/
+
+@[expose] public section
 
 noncomputable section
 

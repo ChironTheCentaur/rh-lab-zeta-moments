@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/CrossTerm.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.InghamReduction
-import ZetaMomentsFC.Vendor.HeatFlowStirling
-import LeanClassics.CarlsonMean
-import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+module
+
+public import ZetaMomentsFC.InghamReduction
+public import ZetaMomentsFC.Vendor.HeatFlowStirling
+public import LeanClassics.CarlsonMean
+public import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+
+
 
 /-!
 # Rung 3b: Oscillatory Cross-Term Bound (`InghamR3b.divisorCrossTermBound`)
@@ -18,6 +22,8 @@ for `Y(X) = ⌊X / (log X)²⌋₊`, via a Cauchy rectangle shift from `σ = 1/2
 on `[X, 2X]`, uniform vertical Stirling bounds on `χ`, and the Montgomery–Vaughan mean value
 theorem on `σ = 3/2`.
 -/
+
+@[expose] public section
 
 open Complex Filter Real Set MeasureTheory
 open scoped Asymptotics Nat

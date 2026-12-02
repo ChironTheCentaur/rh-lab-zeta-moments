@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/TwoPowOmega.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.SquarefreeHarmonic
+module
+
+public import LeanClassics.SquarefreeHarmonic
+
+
 
 /-!
 # `∑_{n ≤ N} 2^{ω(n)} = (6/π²) N log N + O(N)`
@@ -19,6 +23,8 @@ Proof. `2^{ω(n)}` counts the squarefree divisors of `n` (Mathlib's
 `N ∑_{d ≤ N} μ(d)²/d` up to at most `N`, and
 `SquarefreeHarmonic.abs_sum_moebius_sq_div_sub_le` finishes.
 -/
+
+@[expose] public section
 
 open Real Finset
 

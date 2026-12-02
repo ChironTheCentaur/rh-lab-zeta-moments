@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZetaLowerBound.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # For `σ > 1`, `|ζ(σ + it)| ≥ ζ(2σ)/ζ(σ)`
@@ -17,6 +21,8 @@ Proof. Euler factors: with `x = p^{−σ} < 1`, `|1 − p^{−σ−it}| ≤ 1 + 
 `|1 − p^{−2σ}|⁻¹ = 1/(1 − x²) ≤ |1 − p^{−σ−it}|⁻¹ (1 − x)⁻¹`; multiply over `p < n` and let
 `n → ∞` (Mathlib's `riemannZeta_eulerProduct`).
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

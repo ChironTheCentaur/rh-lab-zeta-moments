@@ -14,8 +14,12 @@ SPDX-License-Identifier: Apache-2.0
   Part of the Zeta23 formalization of the paper
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PrimeSideTemp
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PrimeSideTemp
+
+
 
 /-!
 # The concrete prime-side data as an instance of the abstract layer
@@ -28,6 +32,8 @@ Small, dependency-light file (imports only `PrimeSideA.Basic` and `PrimeSideTemp
 * `PrimeSide.evBound_of_eventuallyAt` — an `EventuallyAt`-form result specialised to the concrete
   data is an `EvBound` in `T`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

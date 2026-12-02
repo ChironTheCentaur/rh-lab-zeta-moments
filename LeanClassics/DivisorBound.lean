@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DivisorBound.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # The divisor bound `d(n) ≤ C(ε) n^ε`
@@ -19,6 +23,8 @@ Proof. `d(n) = ∏_{p ∣ n} (a_p + 1)` (Mathlib's `Nat.card_divisors`) and
 (`large_prime_bound`). For every prime, `(p^ε)^a ≥ (1 + ε log 2)^a ≥ 1 + a ε log 2`, so
 `a + 1 ≤ K (p^ε)^a` (`prime_pow_bound`). At most `B` primes are below `B`.
 -/
+
+@[expose] public section
 
 open Real Finset
 

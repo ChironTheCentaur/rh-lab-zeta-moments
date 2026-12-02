@@ -15,9 +15,14 @@ Zeta23/WeilEF/FullLineAssembly.lean — the R → ∞ assembly of
 `full_line_identity` from: rectangle_identity (Contour), the majorant pack + heights +
 vertical limits (FullLine), horizontal_vanish (Horizontal), zero_sum_limit (ZeroSumLimit).
 -/
-import Zeta23.WeilEF.FullLine
-import Zeta23.WeilEF.Horizontal
-import Zeta23.WeilEF.ZeroSumLimit
+module
+
+public import Zeta23.WeilEF.FullLine
+public import Zeta23.WeilEF.Horizontal
+public import Zeta23.WeilEF.ZeroSumLimit
+
+
+@[expose] public section
 
 noncomputable section
 

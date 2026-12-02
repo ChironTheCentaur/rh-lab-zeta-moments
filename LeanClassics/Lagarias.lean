@@ -15,8 +15,13 @@ Re s > 1/2 at which ξ(s) ≠ 0, where ξ(s) = s(s − 1)/2 · Λ₀(s) + 1/2 is
     β + iγ with β > 1/2 would force ξ(σ + iγ) = 0 on all of (1/2, β], infinitely many zeros in a
     bounded window, which is impossible.
 -/
-import Zeta23.XiPrime.ExplicitFormula.ZeroFree
-import LeanClassics.PsiCriterion
+module
+
+public import Zeta23.XiPrime.ExplicitFormula.ZeroFree
+public import LeanClassics.PsiCriterion
+
+
+@[expose] public section
 
 open Complex
 

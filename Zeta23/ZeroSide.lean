@@ -25,12 +25,17 @@ the involution σ = (ρ ↦ 1 − conj ρ) with m ∘ σ = m, and evaluation vec
 v (σ z) = conj ∘ v z). Section 3 instantiates from Defs.lean's ZeroConfig, φ̂, τ_k, a, L and
 lem:poisson.
 -/
-import Zeta23.LinAlg
-import Zeta23.Defs
-import Zeta23.Assembly.Inputs
-import Zeta23.Hypotheses.GzGp
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Topology.Algebra.InfiniteSum.Order
+module
+
+public import Zeta23.LinAlg
+public import Zeta23.Defs
+public import Zeta23.Assembly.Inputs
+public import Zeta23.Hypotheses.GzGp
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Topology.Algebra.InfiniteSum.Order
+
+
+@[expose] public section
 
 noncomputable section
 

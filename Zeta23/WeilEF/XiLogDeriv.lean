@@ -20,11 +20,16 @@ Mathlib normalization (verified): for s ≠ 0, riemannZeta s = completedRiemannZ
 open right half-plane Λ = Γℝ · ζ on the nose (completedZeta_eventuallyEq_mul) — no pole bookkeeping is
 needed for the three statements below (Λ's poles at 0, 1 are excluded by hypothesis).
 -/
-import Mathlib.NumberTheory.LSeries.RiemannZeta
-import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
-import Mathlib.Analysis.Calculus.LogDeriv
-import Mathlib.Analysis.Complex.CauchyIntegral
-import Zeta23.Statement
+module
+
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Zeta23.Statement
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -22,7 +22,12 @@ Used in Zeta23/RvM/LocalCount.lean — it lets the Jensen/ZerosBound disc (centr
 and the σ > 0 growth bound of Zeta23/RvM/ZetaGrowth.lean suffices (no functional equation / Stirling).
 The statement is ℝ-valued to save casts downstream.
 -/
-import Zeta23.Defs.Counting
+module
+
+public import Zeta23.Defs.Counting
+
+
+@[expose] public section
 
 open Set
 

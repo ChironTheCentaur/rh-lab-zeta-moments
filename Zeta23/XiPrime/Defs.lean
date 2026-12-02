@@ -10,12 +10,17 @@ Copyright (c) 2026 Anthropic, PBC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
-import Zeta23.Defs
-import Mathlib.NumberTheory.LSeries.RiemannZeta
-import Mathlib.NumberTheory.ArithmeticFunction.Misc
-import Mathlib.Analysis.Analytic.Order
-import Mathlib.Analysis.Calculus.LogDeriv
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+module
+
+public import Zeta23.Defs
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.NumberTheory.ArithmeticFunction.Misc
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.Calculus.LogDeriv
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+
+
+@[expose] public section
 
 open scoped BigOperators ArithmeticFunction ComplexConjugate
 open Complex MeasureTheory Set

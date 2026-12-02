@@ -15,11 +15,16 @@ The paper's Fourier convention and the bound [eq:hfbound].
 
 Reference: the paper, §2.1 [subsec:weil].
 -/
-import Mathlib.Analysis.Fourier.FourierTransform
-import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-import Mathlib.Analysis.Calculus.Deriv.Support
-import Mathlib.Analysis.Calculus.ContDiff.Deriv
-import Zeta23.Defs
+module
+
+public import Mathlib.Analysis.Fourier.FourierTransform
+public import Mathlib.MeasureTheory.Integral.IntegralEqImproper
+public import Mathlib.Analysis.Calculus.Deriv.Support
+public import Mathlib.Analysis.Calculus.ContDiff.Deriv
+public import Zeta23.Defs
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform

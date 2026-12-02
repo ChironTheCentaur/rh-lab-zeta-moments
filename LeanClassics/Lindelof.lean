@@ -17,8 +17,13 @@ whose Gaussian factor localises at height t₀; a crude bound |ζ(s)| ≪ |t| e^
 (PNT+'s Euler–Maclaurin formula for Re s ≥ 1/2, the functional equation below) supplies the growth
 hypothesis.
 -/
-import LeanClassics.Lagarias
-import Zeta23.FromPNTPlus.ZetaBounds
+module
+
+public import LeanClassics.Lagarias
+public import Zeta23.FromPNTPlus.ZetaBounds
+
+
+@[expose] public section
 
 open Complex Real Set Filter
 

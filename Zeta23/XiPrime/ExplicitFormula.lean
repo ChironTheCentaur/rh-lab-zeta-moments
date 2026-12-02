@@ -41,9 +41,14 @@ Design decisions (do not rely on a body by rfl without checking these):
   and whose mult agrees with xiDerivMult on it, so it applies to Statement's xiDerivZeros however
   that instance is packaged.
 -/
-import Zeta23.XiPrime.Seam
-import Zeta23.WeilEF.Main
-import Zeta23.WeilEF.Effective
+module
+
+public import Zeta23.XiPrime.Seam
+public import Zeta23.WeilEF.Main
+public import Zeta23.WeilEF.Effective
+
+
+@[expose] public section
 
 open scoped BigOperators ArithmeticFunction ComplexConjugate
 open Complex MeasureTheory Set Filter Topology

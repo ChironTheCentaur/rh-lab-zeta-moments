@@ -46,8 +46,13 @@ All constants C may depend on c_ϱ and λ (PrimeSideA convention); T₀ likewise
 The proof is assembled from the 𝓔₁ and 𝓔₂ bounds (Zeta23.PrimeSideA.EndsE1/EndsE2) in the
 theorems below.
 -/
-import Zeta23.PrimeSideA.EndsE1
-import Zeta23.PrimeSideA.EndsE2
+module
+
+public import Zeta23.PrimeSideA.EndsE1
+public import Zeta23.PrimeSideA.EndsE2
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -17,9 +17,13 @@ were produced first, as a self-contained development (namespace `RHLinalg`) acco
 like all Lean code in this repository, written by Claude, under the direction of the paper's authors — and are
 incorporated here unchanged; they have no upstream outside this project (see README § Provenance and attribution).
 -/
-import Zeta23.LinAlg.PosIndex
-import Zeta23.LinAlg.VonNeumann
-import Zeta23.LinAlg.HermitianPosPart
+module
+
+public import Zeta23.LinAlg.PosIndex
+public import Zeta23.LinAlg.VonNeumann
+public import Zeta23.LinAlg.HermitianPosPart
+
+
 
 /-!
 # The rank–trace inequality (paper §3, `lem:ranktrace`)
@@ -38,6 +42,8 @@ Decompose `Q = Q₊ − Q₋` (spectral positive/negative parts). Expand
 `sum_sq_diff_lower` and `sum_sq_lower_of_card_pos_le` bound the remaining
 pieces, and `linarith` assembles.
 -/
+
+@[expose] public section
 
 noncomputable section
 

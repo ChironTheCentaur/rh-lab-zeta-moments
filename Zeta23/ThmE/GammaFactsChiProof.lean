@@ -22,10 +22,15 @@ Key remark: in the Stirling field the conductor constant cancels:
   μ_χ(τ) − (1/2π)log(q|τ|/2π) = (1/2π)[Re ψ(a + iτ/2) − log(|τ|/2)],  a := 1/4 + κ/2 ∈ {1/4, 3/4},
 so the ζ proof applies verbatim at abscissa a.
 -/
-import Zeta23.ThmE.Hypotheses
-import Zeta23.GammaFacts.Complete
-import Zeta23.WeilEF.GammaRBracket
-import Zeta23.ThmE.IntMuChi
+module
+
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.GammaFacts.Complete
+public import Zeta23.WeilEF.GammaRBracket
+public import Zeta23.ThmE.IntMuChi
+
+
+@[expose] public section
 
 noncomputable section
 

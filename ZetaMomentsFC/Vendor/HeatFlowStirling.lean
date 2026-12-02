@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/Vendor/HeatFlowStirling.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # Heat-flow D4d-2: an explicit vertical Stirling bound, uniform in the real part
@@ -33,6 +37,8 @@ the continued `log Γ` branch, but that identification is not stated. `vertical_
 
 No hypotheses. Imports Mathlib only.
 -/
+
+@[expose] public section
 
 open Complex Filter Topology Set MeasureTheory intervalIntegral
 open scoped Real Nat

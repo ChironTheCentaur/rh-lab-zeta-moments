@@ -30,7 +30,12 @@ on the critical line", including proofs of all its analytic inputs:
 Weil's explicit formula, the Riemann–von Mangoldt counts, the Montgomery–Vaughan weighted Hilbert
 inequality, Stirling for Γ'/Γ, and the Chebyshev–Mertens prime bounds.
 -/
-import Zeta23.Final
+module
+
+public import Zeta23.Final
+
+
+@[expose] public section
 
 namespace Zeta23
 

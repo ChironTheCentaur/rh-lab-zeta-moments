@@ -11,8 +11,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Algebra.BigOperators.Field
+
+
 
 /-!
 # The Preissmann–Lévêque eigen-identity (arXiv:2203.14950 Lemma 2.1)
@@ -31,6 +35,8 @@ Proof (pure finite algebra): expand `|iμ u_m|²` as a double sum over `(n,p)`; 
 gives `W_n = −iμ ū_n/c_n − c_m ū_m/(λn−λm)`; the `−iμ|u_n|²/c_n` piece is purely imaginary and
 dies under `Re` — the Montgomery–Vaughan cancellation — leaving the second term.
 -/
+
+@[expose] public section
 
 noncomputable section
 

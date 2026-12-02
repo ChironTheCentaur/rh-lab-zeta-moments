@@ -15,7 +15,11 @@ SPDX-License-Identifier: Apache-2.0
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
   Bracketed labels ([prop:cross], [eq:Msplit], …) and section numbers (§5.4, …) refer to that paper.
 -/
-import Zeta23.PrimeSideB.PPKernel
+module
+
+public import Zeta23.PrimeSideB.PPKernel
+
+
 
 /-!
 # [prop:PP] — the off-diagonal term 𝒪₁ (§5.4)
@@ -31,6 +35,8 @@ So: split the sum below into the 8 MV-shaped sums (after dividing `sub_mul_Aminu
 nonzero for n ≠ m ≥ 1 by injectivity of log), bound each by 2·C·(∫Φ²)·ΣΛ², total 16·C·(∫Φ²)·ΣΛ².
 (Then PP.lean uses [eq:cheb1] ΣΛ(n)² ≪ X log X = XL and ∫Φ² = 2πbL ≤ 2πL to get 𝒪₁ ≪ L²X.)
 -/
+
+@[expose] public section
 
 noncomputable section
 

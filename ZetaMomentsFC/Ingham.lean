@@ -6,13 +6,17 @@ Source: problems/zeta_moments_fc/ZetaMomentsFC/Ingham.lean in ChironTheCentaur/r
 The formal-conjectures statement of `moment_isEquiv₂` in this file is copied verbatim from google-deepmind/formal-conjectures, FormalConjectures/Paper/RiemannZetaMoments.lean at
 commit ea8e3e19 (Copyright The Formal Conjectures Authors, Apache License, Version 2.0).
 -/
-import ZetaMomentsFC.Main
-import ZetaMomentsFC.InghamReduction
-import ZetaMomentsFC.DivisorFourth
-import ZetaMomentsFC.DivisorMeanValue
-import ZetaMomentsFC.CrossTerm
-import ZetaMomentsFC.MellinWeight
-import ZetaMomentsFC.SmoothedAFE
+module
+
+public import ZetaMomentsFC.Main
+public import ZetaMomentsFC.InghamReduction
+public import ZetaMomentsFC.DivisorFourth
+public import ZetaMomentsFC.DivisorMeanValue
+public import ZetaMomentsFC.CrossTerm
+public import ZetaMomentsFC.MellinWeight
+public import ZetaMomentsFC.SmoothedAFE
+
+
 
 /-!
 # Ingham (1926) in formal-conjectures' wording
@@ -30,6 +34,8 @@ Rung 1 reduces the statement to four named `Prop`s in `ZetaMomentsFC/InghamReduc
 them (`DivisorFourth`, `DivisorMeanValue`, `CrossTerm`, `MellinWeight`, `SmoothedAFE`), and rung 5 below applies the
 reduction to those proofs, so the FC statement holds with no hypotheses.
 -/
+
+@[expose] public section
 
 open Complex Filter Real
 open scoped Asymptotics Nat

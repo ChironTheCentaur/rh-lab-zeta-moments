@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypRight.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # The mollified zeta function far to the right
@@ -18,6 +22,8 @@ Proof. As Dirichlet series (Mathlib's `LSeries_convolution'`), `ζ(s) M_N(s) = �
 (`ArithmeticFunction.moebius_mul_coe_zeta`); for `n > N`, `|c_n| ≤ d(n) ≤ n`. Hence
 `|ζM − 1| ≤ ∑_{n>N} n^{1−σ} ≤ N^{3−σ} ∑ n^{−2} ≤ (π²/6) N^{3−σ}`.
 -/
+
+@[expose] public section
 
 open Complex ArithmeticFunction LSeries
 open scoped ArithmeticFunction.Moebius ArithmeticFunction.zeta LSeries.notation

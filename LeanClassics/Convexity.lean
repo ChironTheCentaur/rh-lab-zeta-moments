@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/Convexity.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.RHLindelof
+module
+
+public import LeanClassics.RHLindelof
+
+
 
 /-!
 # Lindelöf's convexity theorem for `ζ` on `0 ≤ σ ≤ 1`
@@ -27,6 +31,8 @@ doubly exponentially in the strip (`Lindelof.norm_zeta_le_strip`), so Mathlib's
 hypotheses for `|t| ≥ 3` and from continuity for `|t| ≤ 3`; `log(|t| + 3) ≤ (|t| + 3)^ε/ε` absorbs
 the logarithm.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

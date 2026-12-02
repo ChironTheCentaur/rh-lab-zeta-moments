@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypJensen.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.ZeroDensity
-import LeanClassics.DensityHypRight
+module
+
+public import LeanClassics.ZeroDensity
+public import LeanClassics.DensityHypRight
+
+
 
 /-!
 # Counting zeros of `ζ` with the mollified function `h = 1 − (ζM − 1)²`
@@ -24,6 +28,8 @@ circle and `−log|h(c)| ≤ 2|f(c)|²`, `|f(c)| ≤ 2N^{−2}` (`norm_zeta_mul_
 `(κ/6)(2κ) N(σ; T, 2T) ≤ Λ + (T + 1) · 2(2N^{−2})²` (centres `5 + it`, `T − κ ≤ t ≤ 2T + κ`, Fubini as in
 `Density.integral_circleAverage_le`).
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Metric MeromorphicOn
 open Zeta23

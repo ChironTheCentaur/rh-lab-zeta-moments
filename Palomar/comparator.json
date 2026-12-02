@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "RiemannZetaMoments.moment_isEquiv\u2081",
+    "RiemannZetaMoments.moment_isEquiv\u2082"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

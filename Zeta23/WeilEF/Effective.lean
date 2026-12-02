@@ -22,13 +22,18 @@ E2. zeta_local_zero_count_explicit : N(t,t+1] ≤ A₀ * log(|t|+3) with named A
 E3. mu_increment_explicit : |μ(t+r) − μ(t)| ≤ K(|r| + r²)/t with named K (from
     digamma_stirling's ≤ 3/im² remainder + the explicit main-term derivative).
 -/
-import Zeta23.RvM.ZetaGrowth
-import Zeta23.RvM.LocalCount
-import Zeta23.RvM.CountByIntegral
-import Zeta23.GammaFacts.StirlingVert
-import Zeta23.WeilEF.Landau
-import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
-import Zeta23.ThmE.GammaFactsChiProof
+module
+
+public import Zeta23.RvM.ZetaGrowth
+public import Zeta23.RvM.LocalCount
+public import Zeta23.RvM.CountByIntegral
+public import Zeta23.GammaFacts.StirlingVert
+public import Zeta23.WeilEF.Landau
+public import Mathlib.NumberTheory.LSeries.HurwitzZetaValues
+public import Zeta23.ThmE.GammaFactsChiProof
+
+
+@[expose] public section
 
 noncomputable section
 

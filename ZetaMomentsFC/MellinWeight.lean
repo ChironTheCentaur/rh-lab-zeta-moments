@@ -4,8 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/MellinWeight.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+module
+
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+public import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Asymptotics Topology
 

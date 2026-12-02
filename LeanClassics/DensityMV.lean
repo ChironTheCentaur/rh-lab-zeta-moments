@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityMV.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.ZetaMeanSquare
-import Zeta23.MV.Final
+module
+
+public import LeanClassics.ZetaMeanSquare
+public import Zeta23.MV.Final
+
+
 
 /-!
 # Mean value of a Dirichlet polynomial on an interval (Montgomery–Vaughan form)
@@ -24,6 +28,8 @@ zeta23 (`Zeta23.MV.mvDiag_thirteen`: `|B(u)| ≤ 13 ∑ |y_r(u)|²/δ_r`), bound
 Dirichlet polynomial, `λ_n = −log(n + 1)` and `δ_n = 1/(n + 2)` (from `log y ≥ 1 − 1/y`), and
 `(n + 1)^{−2σ}(n + 2) ≤ 2`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter
 

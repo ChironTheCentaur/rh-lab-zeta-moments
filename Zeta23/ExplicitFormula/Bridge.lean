@@ -21,10 +21,15 @@ and the clean bridge
 i.e. the literature-form explicit formula [eq:EFstd] (plus the Stirling facts for μ that PaperInputs already
 carries) implies the paper's [prop:EF]/[eq:EF] exactly as Hypotheses.lean states it.
 -/
-import Zeta23.ExplicitFormula
-import Zeta23.Hypotheses
-import Zeta23.Poisson.PaperFT
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import Zeta23.ExplicitFormula
+public import Zeta23.Hypotheses
+public import Zeta23.Poisson.PaperFT
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+
+@[expose] public section
 
 open MeasureTheory Complex Filter Set
 open scoped Real FourierTransform ComplexConjugate

@@ -26,10 +26,15 @@ hypotheses. Helper lemmas are namespaced Zeta23.GzGp to avoid clashing with Zeta
 Params.phiHat_conj / Params.phiHat_ofReal (same statements; proved here independently so
 this file depends only on Zeta23.Hypotheses).
 -/
-import Zeta23.Hypotheses
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import Zeta23.Hypotheses
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+
+
+@[expose] public section
 
 open scoped ComplexConjugate
 open Complex MeasureTheory Set

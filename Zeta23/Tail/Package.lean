@@ -20,9 +20,14 @@ Zeta23.Params.half_le_a, C₁ ≤ 2‖ϱ″‖₁ = Zeta23.Params.C1_le (Taper.l
 conj φ̂(z̄) = φ̂(z) = Zeta23.GzGp.phiHat_conj (hypothesis-free). The side condition 8w ≤ L
 [eq:wrange] holds eventually since L = λ log(T/2π) → ∞ (Zeta23.Tail.tendsto_L_atTop).
 -/
-import Zeta23.Tail
-import Zeta23.Taper
-import Zeta23.Hypotheses.GzGp
+module
+
+public import Zeta23.Tail
+public import Zeta23.Taper
+public import Zeta23.Hypotheses.GzGp
+
+
+@[expose] public section
 
 noncomputable section
 

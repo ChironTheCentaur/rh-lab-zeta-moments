@@ -23,17 +23,23 @@ v4.29.0 port (commit 10e1218932db7e2432aa5881d750acb819e91f19) when the project
 moved to Lean v4.32.2 / Mathlib 905b95818eb32af7874a58b427f50c1711a5e96c.
 Modified 2026 by Anthropic PBC.
 -/
-import Zeta23.Prelude.InstancePriorities
-import Mathlib.Algebra.Lie.OfAssociative
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import Mathlib.Analysis.CStarAlgebra.Classes
-import Mathlib.Analysis.Complex.HasPrimitives
-import Mathlib.Data.Rat.Cast.OfScientific
-import Mathlib.Algebra.Order.Star.Real
-import Mathlib.RingTheory.SimpleRing.Principal
-import Mathlib.Analysis.Complex.BorelCaratheodory
-import Mathlib.Analysis.Analytic.Order
-import Mathlib.Analysis.Normed.Module.Connected
+module
+
+public import Mathlib.Analysis.Complex.RemovableSingularity
+public import Zeta23.Prelude.InstancePriorities
+public import Mathlib.Algebra.Lie.OfAssociative
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import Mathlib.Analysis.CStarAlgebra.Classes
+public import Mathlib.Analysis.Complex.HasPrimitives
+public import Mathlib.Data.Rat.Cast.OfScientific
+public import Mathlib.Algebra.Order.Star.Real
+public import Mathlib.RingTheory.SimpleRing.Principal
+public import Mathlib.Analysis.Complex.BorelCaratheodory
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.Normed.Module.Connected
+
+
+@[expose] public section
 
 open Nat Filter Set Function Complex Real ComplexConjugate MeasureTheory
 

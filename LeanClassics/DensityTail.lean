@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityTail.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.NymanPlancherel
-import LeanClassics.RealZeros
+module
+
+public import LeanClassics.NymanPlancherel
+public import LeanClassics.RealZeros
+
+
 
 /-!
 # Mean square of the Euler–Maclaurin remainder of `ζ` on a vertical line
@@ -20,6 +24,8 @@ of `g(w) = (⌊N/w⌋ + 1/2 − N/w) w^{σ − 1/2}` (for `w < 1`; `0` at `w = 1
 (`Nyman.Plancherel.integral_norm_sq_mellin`) bounds the integral over the whole line by
 `2π N^{−2σ} ∫_0^1 |g|² ≤ (π/2) N^{−2σ}`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter
 

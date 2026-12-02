@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/SquaredDivisorLSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DivisorSquareLSeries
+module
+
+public import LeanClassics.DivisorSquareLSeries
+
+
 
 /-!
 # `d(n)² = ∑_{m ∣ n} d(m²)` and `∑ d(n)²/n^s = ζ(s)⁴/ζ(2s)` for `Re s > 1`
@@ -19,6 +23,8 @@ Proof. Both sides of `sq_sigma_zero_eq` are multiplicative and agree on prime po
 `(i + 1)² = 1 + 3 + ⋯ + (2i + 1)` (Mathlib's `IsMultiplicative.eq_iff_eq_on_prime_powers`).
 Then `DivisorSquareLSeries.LSeries_sigma_zero_sq` and Mathlib's `LSeries_mul'`.
 -/
+
+@[expose] public section
 
 open Complex ArithmeticFunction LSeries Finset
 open scoped LSeries.notation ArithmeticFunction.zeta ArithmeticFunction.sigma

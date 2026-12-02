@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZeroDensityAlmostAll.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.ZeroDensity
-import LeanClassics.Corollaries
+module
+
+public import LeanClassics.ZeroDensity
+public import LeanClassics.Corollaries
+
+
 
 /-!
 # Bohr–Landau: `N(σ, T) = O(T)` for every `σ > 1/2`, and almost all zeros lie near the line
@@ -22,6 +26,8 @@ of height at most `3`. The reflection `ρ ↦ 1 − ρ̄` preserves the zeros, t
 multiplicities (zeta23's `zetaSeam`). Then `N(T) ∼ (T/2π) log T` (`RvM.zeroCount_isEquivalent`)
 and `T = o(T log T)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Asymptotics
 open Zeta23

@@ -21,7 +21,12 @@ bound `ζ'/ζ` by the good-height hypothesis and `Γℝ'/Γℝ = −log π/2 + �
 (`logDeriv_completedZeta_one_sub`), `1−s` lying on the opposite good horizontal.  Hence
 `‖HIntegral‖ ≤ (2c−1)·C_H·K·log²(j+10)/(1+R_j²) → 0`.
 -/
-import Zeta23.WeilEF.FullLine
+module
+
+public import Zeta23.WeilEF.FullLine
+
+
+@[expose] public section
 
 noncomputable section
 

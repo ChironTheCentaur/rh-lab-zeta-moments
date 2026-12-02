@@ -19,9 +19,14 @@ pulling Taper/Decay, Taper/Fourier.  Hypotheses: `hP : P.Valid`,
 `hwL : 8 * P.w ≤ P.L T` ([eq:wrange]).  The remaining Params-layer facts (φ̂/Φ, ψ, g, A_φ,
 Plancherel) are in the umbrella Zeta23/Taper.lean.
 -/
-import Zeta23.Taper.Basic
-import Zeta23.Taper.Norms
-import Zeta23.Taper.Strip
+module
+
+public import Zeta23.Taper.Basic
+public import Zeta23.Taper.Norms
+public import Zeta23.Taper.Strip
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 

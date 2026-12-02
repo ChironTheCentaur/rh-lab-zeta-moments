@@ -32,12 +32,17 @@ CONVENTIONS (paper [Notation]).  Paper Fourier transform:
 Mathlib: 𝓕 f w = ∫ v, exp(-2πi v w) • f v.  Dictionary (proved below, `paperFT_ofReal_eq_fourier`):
     h_f(τ) = 𝓕 f (-τ/(2π)).
 -/
-import Mathlib.Analysis.Fourier.Inversion
-import Mathlib.Analysis.Fourier.Convolution
-import Mathlib.Analysis.Calculus.ContDiff.Convolution
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import Zeta23.Defs
+module
+
+public import Mathlib.Analysis.Fourier.Inversion
+public import Mathlib.Analysis.Fourier.Convolution
+public import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Zeta23.Defs
+
+
+@[expose] public section
 
 open MeasureTheory Complex Filter Set
 open scoped Real FourierTransform Convolution ComplexConjugate ArithmeticFunction

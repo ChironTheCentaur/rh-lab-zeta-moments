@@ -18,11 +18,16 @@ Zeta23.WeilEF.GoodHeights, differentiable_paperFT,
 XiLogDeriv zeros/poles data, Mathlib completedRiemannZeta_residue_one /
 completedHurwitzZetaEven_residue_zero.
 -/
-import Zeta23.WeilEF.VerticalLine
-import Zeta23.WeilEF.GoodHeights
-import Zeta23.Analytic.RectangleLogDeriv
-import Zeta23.RvM.CountByIntegral
-import Zeta23.Statement.SeamClosed
+module
+
+public import Zeta23.WeilEF.VerticalLine
+public import Zeta23.WeilEF.GoodHeights
+public import Zeta23.Analytic.RectangleLogDeriv
+public import Zeta23.RvM.CountByIntegral
+public import Zeta23.Statement.SeamClosed
+
+
+@[expose] public section
 
 noncomputable section
 

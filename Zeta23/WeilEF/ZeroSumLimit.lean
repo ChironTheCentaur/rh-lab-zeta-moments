@@ -18,8 +18,13 @@ The zero-side limit: along heights R_j ∈ [j+7, j+8] the finite sums Σ_{|γ_ρ
 convergent tsum over all nontrivial zeros (EF_zero_sum_summable,
 Zeta23/WeilEF/ZeroSummability.lean), since the windows {|Im ρ| < R_j} increase and exhaust the carrier.
 -/
-import Zeta23.WeilEF.Contour
-import Zeta23.WeilEF.ZeroSummability
+module
+
+public import Zeta23.WeilEF.Contour
+public import Zeta23.WeilEF.ZeroSummability
+
+
+@[expose] public section
 
 noncomputable section
 

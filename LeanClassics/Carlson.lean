@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/Carlson.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.CarlsonWindow
-import LeanClassics.DensityHyp
+module
+
+public import LeanClassics.CarlsonWindow
+public import LeanClassics.DensityHyp
+
+
 
 /-!
 # `N(σ, T) = o(T)` for every `σ > 1/2`, unconditionally
@@ -23,6 +27,8 @@ square of `ζ M_X − 1` over `[T − 7, 2T + 7]` on every line `Re s ∈ [σ �
 `Λ = η T` for any `η > 0` once `X` and `T` are large. So `N(σ; T, 2T) ≤ ε T` for large `T`, and the
 dyadic sum `DensityHyp.Nsigma_le_of_dyadic` gives `N(σ; 0, T) ≤ M + ε T`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology Asymptotics
 

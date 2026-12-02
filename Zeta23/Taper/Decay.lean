@@ -18,9 +18,14 @@ Canonical text: the paper, §2.2 [subsec:family].  See Zeta23/Taper.lean header 
 generic parameters (ϱ : ℝ → ℝ) (L w : ℝ); paper's side condition is 1 ≤ w ≤ L/8 [eq:wrange];
 each lemma carries the minimal hypothesis it needs.
 -/
-import Mathlib
-import Zeta23.Taper.Norms
-import Zeta23.Taper.Strip
+module
+
+public import Mathlib
+public import Zeta23.Taper.Norms
+public import Zeta23.Taper.Strip
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform

@@ -31,8 +31,13 @@ MATHLIB INVENTORY, what this file leans on:
 * smoothness  Real.contDiff_fourier  (Mathlib/Analysis/Fourier/FourierTransformDeriv.lean);
 * integrable_inv_one_add_sq  (dominating function (1+r²)⁻¹ for the decay |φ̂(r)| ≤ min(C₀, C₂/r²)).
 -/
-import Mathlib
-import Zeta23.Taper.Strip
+module
+
+public import Mathlib
+public import Zeta23.Taper.Strip
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform ComplexConjugate

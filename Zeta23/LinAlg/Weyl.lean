@@ -17,9 +17,13 @@ were produced first, as a self-contained development (namespace `RHLinalg`) acco
 like all Lean code in this repository, written by Claude, under the direction of the paper's authors — and are
 incorporated here unchanged; they have no upstream outside this project (see README § Provenance and attribution).
 -/
-import Zeta23.LinAlg.PosIndex
-import Zeta23.LinAlg.Sylvester
-import Mathlib.Algebra.Order.Chebyshev
+module
+
+public import Zeta23.LinAlg.PosIndex
+public import Zeta23.LinAlg.Sylvester
+public import Mathlib.Algebra.Order.Chebyshev
+
+
 
 /-!
 # Weyl's inequality and the thresholded Cauchy–Schwarz count
@@ -29,6 +33,8 @@ tools (beyond `lem:inertia` and `lem:ranktrace`); they are needed for
 Theorems B and C (simple zeros, distinct zeros) but not for Theorem A (2/3 on
 the critical line).
 -/
+
+@[expose] public section
 
 noncomputable section
 

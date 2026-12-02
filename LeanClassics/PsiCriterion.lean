@@ -17,7 +17,12 @@ Re s > 1, so Φ ≡ 0 on Re s > 1/2. At a zero ρ ≠ 1 there, (s−1)h' = h·(1
 left side has order ord_ρ h − 1 and the right side order ≥ ord_ρ h, which is finite. Contradiction.
 Zeros with Re s < 1/2 reflect through Λ(s) = Λ(1 − s).
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
+@[expose] public section
 
 open Filter Asymptotics Complex ArithmeticFunction
 open scoped ArithmeticFunction.vonMangoldt LSeries.notation

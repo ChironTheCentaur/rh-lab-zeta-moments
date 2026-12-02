@@ -33,8 +33,13 @@ for an ABSTRACT `ZeroConfig`; only `Zeta23/ThmE/Statement.lean` mentions Mathlib
 `DirichletCharacter.LFunction`.  Everything the paper derives from these inputs is proved in the sibling files;
 this file only states the inputs.
 -/
-import Zeta23.Hypotheses
-import Mathlib.NumberTheory.DirichletCharacter.Basic
+module
+
+public import Zeta23.Hypotheses
+public import Mathlib.NumberTheory.DirichletCharacter.Basic
+
+
+@[expose] public section
 
 open scoped BigOperators ArithmeticFunction ComplexConjugate
 open Complex MeasureTheory Set

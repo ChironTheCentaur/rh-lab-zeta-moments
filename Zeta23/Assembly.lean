@@ -14,17 +14,21 @@ SPDX-License-Identifier: Apache-2.0
 Part of the Zeta23 formalization of
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.LinAlg
-import Zeta23.Defs
-import Zeta23.Defs.Counting
-import Zeta23.Assembly.Inputs
-import Zeta23.Hypotheses
-import Zeta23.PrimeSideTemp
-import Zeta23.TracesBoundsE
-import Mathlib.Analysis.Matrix.Normed
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Zeta23.LinAlg
+public import Zeta23.Defs
+public import Zeta23.Defs.Counting
+public import Zeta23.Assembly.Inputs
+public import Zeta23.Hypotheses
+public import Zeta23.PrimeSideTemp
+public import Zeta23.TracesBoundsE
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Mathlib.Analysis.Real.Pi.Bounds
+
+
 
 /-!
 # §4 "The counting inequalities" and §6 "Proofs of Theorems A, B, C" — assembly
@@ -61,6 +65,8 @@ taper constant `a` must cancel in `tr Ĝ = N + O(√X / a)`.
 Scalar field: `ZeroSide.lean` works over `ℂ` (the inertia argument lives on `ℂ^d`); Part A is kept
 `RCLike`-generic like `RHLinalg` and is instantiated at `ℂ` in Part F.
 -/
+
+@[expose] public section
 
 noncomputable section
 

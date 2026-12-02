@@ -50,8 +50,13 @@ FILE LAYOUT:
      weights in EndsWeighted.lean) — calE2_bound;
   Ends.lean — assembly lem_ends' / lem_ends (proved from the two bounds).
 -/
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PiFacts
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PiFacts
+
+
+@[expose] public section
 
 noncomputable section
 

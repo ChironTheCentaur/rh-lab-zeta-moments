@@ -10,8 +10,13 @@ Copyright (c) 2026 Anthropic, PBC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
-import Mathlib
-import Zeta23.Taper.Basic
+module
+
+public import Mathlib
+public import Zeta23.Taper.Basic
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform

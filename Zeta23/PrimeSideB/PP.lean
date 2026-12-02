@@ -11,9 +11,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PrimeSideB.PPKernel
-import Zeta23.PrimeSideB.PPOffDiag
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PrimeSideB.PPKernel
+public import Zeta23.PrimeSideB.PPOffDiag
+
+
 
 /-!
 # Prime side, part B/PP — paper §5 [prop:PP] (§5.4): the term 𝓜[P_X,P_X]
@@ -50,6 +54,8 @@ and H-MV = `Zeta23.MVHilbert` [lem:MV] from Zeta23/Hypotheses.lean (fields of `P
 Constants: the paper's O(L²X) constant (and the λ=1 "18/L" sharpness) is not load-bearing;
 we prove ∃ C.
 -/
+
+@[expose] public section
 
 noncomputable section
 

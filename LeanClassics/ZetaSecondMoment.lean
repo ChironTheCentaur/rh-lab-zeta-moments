@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZetaSecondMoment.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityMeanSquare
+module
+
+public import LeanClassics.DensityMeanSquare
+
+
 
 /-!
 # Hardy–Littlewood: `∫₀ᵀ |ζ(1/2 + it)|² dt ∼ T log T`
@@ -28,6 +32,8 @@ mean value theorem, now with both signs (`abs_integral_norm_sq_sum_sub_le`), giv
 `Density.integral_norm_sq_zeta_le` (`integral_norm_sq_E_le`). Then
 `(1 − η)|a|² − (1 + 1/η)|e|² ≤ |a + e|² ≤ (1 + η)|a|² + (1 + 1/η)|e|²` with `η = 1/√(log X)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Asymptotics
 

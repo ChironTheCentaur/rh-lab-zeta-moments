@@ -24,14 +24,19 @@ Summing against −ζ'/ζ(c+it) = Σ Λ(n)n^{−c−it} (Mathlib LSeries, 1 < c)
 tsum/integral swap (domination: ‖paperFT k_b t‖(1+t²) ≤ ‖k_b‖₁+‖k_b''‖₁ from
 Zeta23.EF.norm_paperFT_mul_one_add_sq_le × Σ Λ(n)n^{−c} < ∞) gives the prime side.
 -/
-import Zeta23.WeilEF.XiLogDeriv
-import Zeta23.GammaFacts.StirlingVert
-import Mathlib.NumberTheory.LSeries.Dirichlet
-import Zeta23.ExplicitFormula
-import Zeta23.ExplicitFormula.Bridge
-import Zeta23.WeilEF.GammaRBracket
-import Zeta23.Poisson.PaperFT
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+module
+
+public import Zeta23.WeilEF.XiLogDeriv
+public import Zeta23.GammaFacts.StirlingVert
+public import Mathlib.NumberTheory.LSeries.Dirichlet
+public import Zeta23.ExplicitFormula
+public import Zeta23.ExplicitFormula.Bridge
+public import Zeta23.WeilEF.GammaRBracket
+public import Zeta23.Poisson.PaperFT
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+
+
+@[expose] public section
 
 noncomputable section
 

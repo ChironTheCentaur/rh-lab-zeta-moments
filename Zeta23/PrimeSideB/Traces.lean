@@ -14,11 +14,15 @@ SPDX-License-Identifier: Apache-2.0
   Part of the Zeta23 formalization of the paper
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideB
-import Zeta23.PrimeSideB.Concrete
-import Zeta23.PrimeSideA
-import Zeta23.PrimeSideB.PP
-import Zeta23.Hypotheses
+module
+
+public import Zeta23.PrimeSideB
+public import Zeta23.PrimeSideB.Concrete
+public import Zeta23.PrimeSideA
+public import Zeta23.PrimeSideB.PP
+public import Zeta23.Hypotheses
+
+
 
 /-!
 # [thm:traces] for the concrete data — instantiating the abstract assembly
@@ -36,6 +40,8 @@ import Zeta23.Hypotheses
   `Zeta23/PrimeSideA/Bridge.lean` from Taper.lean / Poisson.lean);
 * `thm_traces_of_localHyps : … → ThmTracesHyp P Z`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

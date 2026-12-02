@@ -14,11 +14,15 @@ SPDX-License-Identifier: Apache-2.0
 Part of the Zeta23 formalization of
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideA.Defs
+module
+
+public import Zeta23.PrimeSideA.Defs
 
 
 -- Contains: LocalHyps, EventuallyAt, the 𝓜-bilinearity/sup-bound lemmas, the large-T regime
 -- lemmas, and all per-grid-point lemmas for [prop:trace].
+
+
 
 /-!
 # Prime side, part A — paper §5 [sec:prime]:  [prop:trace], [lem:ends], [eq:Msplit], [prop:mumu], [prop:cross]
@@ -45,6 +49,8 @@ reading.  This is a deviation from the paper.
                       [lem:poisson] (★); [eq:PiPfacts] for Π_X;
                       parameter regime [eq:wrange], `0<λ≤1`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

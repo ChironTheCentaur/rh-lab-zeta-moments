@@ -4,11 +4,15 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/SmoothedAFEKernel.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.InghamReduction
-import ZetaMomentsFC.Vendor.HeatFlowStirling
-import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
-import Zeta23.RvM.ZetaGrowth
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import ZetaMomentsFC.InghamReduction
+public import ZetaMomentsFC.Vendor.HeatFlowStirling
+public import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+public import Zeta23.RvM.ZetaGrowth
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+
 
 /-!
 # Rung 4b (Part 1): Entire Completed-Zeta Mellin Identity & Vertical Stirling Kernel Bound
@@ -23,6 +27,8 @@ Proves two unconditional core results for `InghamR1.SmoothedZetaSqL2`:
    `((t / (2 * π)) ^ w) * exp (I * (π / 2) * w)` and expands `ζ(s + w)²` into the smoothed
    divisor series `∑' n, d(n + 1) (n + 1)^{-1/2 - i t} afeW (2 * π * (n + 1) / t)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory Filter Topology intervalIntegral
 open scoped Asymptotics Nat ComplexConjugate

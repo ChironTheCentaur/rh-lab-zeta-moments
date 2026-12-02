@@ -23,9 +23,14 @@ N(T₁,T₂) = (1/2πi)∮ Λ'/Λ.
   f in the rectangle  ⟹  RectangleIntegral' (g · f'/f) z w = Σ_{ρ∈Z} ord_ρ(f) · g(ρ).
 * `finite_zeros_rectangle`, `rectangleIntegral'_mul_logDeriv'`: the zero set is finite; self-contained form.
 -/
-import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
-import Mathlib.Analysis.Analytic.Order
-import Mathlib.Analysis.Calculus.LogDeriv
+module
+
+public import Zeta23.FromPNTPlus.ResidueCalcOnRectangles
+public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.Calculus.LogDeriv
+
+
+@[expose] public section
 
 open Complex Set Topology Filter Asymptotics Real
 

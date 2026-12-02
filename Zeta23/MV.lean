@@ -41,8 +41,13 @@ the scaling x ↦ t x, z ↦ z/t — an elementary route that avoids operator no
 immaterial (∃ C).  Result: Zeta23.MVHilbert_of_diag : 0 ≤ C → MVDiag C → MVHilbert (2 * C), and
 Zeta23.exists_MVHilbert_of_diag for the ∃-forms used by PaperInputs.MV.
 -/
-import Zeta23.Hypotheses
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Zeta23.Hypotheses
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Hardy–Littlewood Second Moment and Ingham Fourth Moment of the Riemann Zeta Function
+  description: 'Complete unconditional Lean 4 / Mathlib formalization of the two proved asymptotic moment
+    theorems for the Riemann zeta function on the critical line matching google-deepmind/formal-conjectures
+    verbatim (FormalConjectures/Paper/RiemannZetaMoments.lean): (1) Hardy and Littlewood''s (1918) second-moment
+    asymptotic (1/T) ∫_0^T |ζ(1/2 + it)|² dt ~ log T (moment_isEquiv₁); and (2) Ingham''s (1926) fourth-moment
+    asymptotic (1/T) ∫_0^T |ζ(1/2 + it)|⁴ dt ~ (1 / (2 π²)) (log T)⁴ (moment_isEquiv₂). The proofs formalize
+    approximate functional equations for ζ(s) and ζ(s)², Montgomery–Vaughan mean-value / Hilbert inequality
+    estimates, and divisor-sum asymptotics ∑_{n ≤ X} d(n)² / n ~ (1 / (2 π²)) (log X)⁴ / 4.'
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11M06
+sources:
+- title: Contributions to the theory of the Riemann zeta-function and the theory of the distribution of
+    primes
+  authors:
+  - G. H. Hardy
+  - J. E. Littlewood
+  type: paper
+  location: Acta Math. 41 (1918), 119-196
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Proves the asymptotic mean square (1/T) ∫_0^T |ζ(1/2 + it)|² dt ~ log T.
+- title: Mean-value theorems in the theory of the Riemann zeta-function
+  authors:
+  - A. E. Ingham
+  type: paper
+  location: Proc. London Math. Soc. (2) 27 (1926), 273-300
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Proves the fourth-moment asymptotic (1/T) ∫_0^T |ζ(1/2 + it)|⁴ dt ~ (1 / (2 π²)) (log T)⁴.
+- title: 'The Riemann Hypothesis: Past, Present and a Letter Through Time'
+  authors:
+  - Alain Connes
+  id: arXiv:2602.04022
+  type: paper
+  location: arXiv:2602.04022 (2026), §3.4.5
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Survey source for FormalConjectures/Paper/RiemannZetaMoments.lean.
+- title: Zeta23 and PrimeNumberTheoremAnd analytic number theory modules
+  authors:
+  - Alex Kontorovich
+  - Terence Tao
+  - Anthropic PBC
+  type: repository
+  location: Adapted Zeta23/ and FromPNTPlus/ modules included in this repository
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Provides Montgomery–Vaughan mean-value bounds (Zeta23/MV/), Stirling estimates, and analytic zeta
+    infrastructure.
+completeness:
+  scope: partial
+  note: Proves both solved cases (k = 1 Hardy–Littlewood and k = 2 Ingham) in FormalConjectures/Paper/RiemannZetaMoments.lean.
+    Open higher-moment conjectures (k ≥ 3, Keating–Snaith) are not claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.35.0, Mathlib, verbatim statement-matching
+      audits against google-deepmind/formal-conjectures, and local axiom audits.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: local machine
+    prompting_notes: Formalized smoothed approximate functional equations for ζ and ζ², diagonal/off-diagonal
+      mean-square bounds via Montgomery–Vaughan, and Ramanujan's ∑ d(n)² n^{-s} = ζ(s)⁴/ζ(2s) leading
+      coefficient.
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
+    formalization, with automated statement-fidelity and axiom checks.
+fidelity:
+  divergences: None relative to FormalConjectures/Paper/RiemannZetaMoments.lean; moment, moment_isEquiv₁,
+    and moment_isEquiv₂ match verbatim.
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
+    cleanly under Lean 4.35.0, and audited with #print axioms.'
+alignment:
+  namespace: RiemannZetaMoments
+  statements:
+  - source: Hardy–Littlewood (1918), second moment of ζ(1/2 + it)
+    lean: RiemannZetaMoments.moment_isEquiv₁
+    module: ZetaMomentsFC.Main
+    status: proved
+    note: Verbatim match to FormalConjectures.
+  - source: Ingham (1926), fourth moment of ζ(1/2 + it)
+    lean: RiemannZetaMoments.moment_isEquiv₂
+    module: ZetaMomentsFC.Ingham
+    status: proved
+    note: Verbatim match to FormalConjectures.
+acknowledgements: Built on Lean 4, Mathlib, problem statements from google-deepmind/formal-conjectures,
+  and adapted analytic number theory infrastructure from PrimeNumberTheoremAnd and Zeta23 (Anthropic PBC).

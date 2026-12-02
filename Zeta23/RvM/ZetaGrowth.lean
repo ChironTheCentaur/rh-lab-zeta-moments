@@ -33,9 +33,14 @@ CONTENT:
 NOT here: anything for Re s ≤ 0 (that needs the functional equation + Γ-ratio growth, i.e.
 Stirling); no consumer in this repository needs it (σ ≥ 1/4 suffices).
 -/
-import Zeta23.FromPNTPlus.ZetaBounds
-import Mathlib.NumberTheory.ZetaValues
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Zeta23.FromPNTPlus.ZetaBounds
+public import Mathlib.NumberTheory.ZetaValues
+public import Mathlib.Analysis.Real.Pi.Bounds
+
+
+@[expose] public section
 
 open Complex Set MeasureTheory Real
 

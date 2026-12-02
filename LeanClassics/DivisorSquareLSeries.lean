@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DivisorSquareLSeries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.SquarefreeLSeries
+module
+
+public import LeanClassics.SquarefreeLSeries
+
+
 
 /-!
 # `d(n²) = ∑_{d ∣ n} 2^{ω(d)}` and `∑ d(n²)/n^s = ζ(s)³/ζ(2s)` for `Re s > 1`
@@ -21,6 +25,8 @@ Proof. Both sides of `sigma_zero_sq_eq` are multiplicative and agree on prime po
 With `2^{ω} = ζ * μ²` (`TwoPowOmega.two_pow_omega_eq`), `d(n²)` is `ζ * ζ * μ²`, and
 `SquarefreeLSeries.LSeries_moebius_sq` with Mathlib's `LSeries_mul'` finishes.
 -/
+
+@[expose] public section
 
 open Complex ArithmeticFunction LSeries Finset
 open scoped LSeries.notation ArithmeticFunction.zeta ArithmeticFunction.Moebius

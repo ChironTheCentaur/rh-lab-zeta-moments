@@ -17,7 +17,11 @@ were produced first, as a self-contained development (namespace `RHLinalg`) acco
 like all Lean code in this repository, written by Claude, under the direction of the paper's authors — and are
 incorporated here unchanged; they have no upstream outside this project (see README § Provenance and attribution).
 -/
-import Mathlib.Analysis.Matrix.PosDef
+module
+
+public import Mathlib.Analysis.Matrix.PosDef
+
+
 
 /-!
 # Positive index of a Hermitian matrix
@@ -31,6 +35,8 @@ This file defines `posIndex` via the eigenvalue count, together with the
 real-valued trace `rtrace` and squared Frobenius norm `frobSq` needed for
 the rank–trace inequality (paper §3, `lem:ranktrace`).
 -/
+
+@[expose] public section
 
 noncomputable section
 

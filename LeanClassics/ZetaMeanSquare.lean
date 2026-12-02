@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZetaMeanSquare.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.ZetaRealBounds
+module
+
+public import LeanClassics.ZetaRealBounds
+
+
 
 /-!
 # For `σ > 1`, `(1/T) ∫_0^T |ζ(σ + it)|² dt → ζ(2σ)`
@@ -20,6 +24,8 @@ Proof. For a finite sum, expanding `|F|²` leaves the diagonal `T ∑ |a_n|²` p
 tail beyond `N` is uniformly at most `∑_{n ≥ N} |a_n|`. For `ζ`, `a_n = (n + 1)^{−σ}` and
 `λ_n = −log(n + 1)`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

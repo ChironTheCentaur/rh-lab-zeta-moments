@@ -51,9 +51,14 @@ FOURIER CONVENTION: paper f̂(τ) := ∫ f(u) e^{iτu} du (§1.4) = `Zeta23.pape
 this side we only meet φ̂ and Φ := (φ²)^ on ℝ, where they are real and even; we carry them as
 functions ℝ → ℝ (= `phiHatR`, `PhiR` of Defs.lean).
 -/
-import Mathlib
-import Zeta23.Hypotheses
+module
 
+public import Mathlib
+public import Zeta23.Hypotheses
+
+
+
+@[expose] public section
 
 noncomputable section
 

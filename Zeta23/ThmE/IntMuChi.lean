@@ -22,8 +22,13 @@ g := μ_χ − (log q)/(2π), since the conductor cancels in the Stirling field:
 and ell1q q T = ell1 T + log q, so
   ∫_T^{2T} μ_χ = T·ell1q/(2π) + O(1/T),   ∫_T^{2T} μ_χ² = (T·ell1q²/4π²)(1 + O(l⁻²)).
 -/
-import Zeta23.ThmE.Hypotheses
-import Zeta23.GammaFacts.IntMu
+module
+
+public import Zeta23.ThmE.Hypotheses
+public import Zeta23.GammaFacts.IntMu
+
+
+@[expose] public section
 
 noncomputable section
 

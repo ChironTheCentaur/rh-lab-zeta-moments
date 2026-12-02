@@ -14,11 +14,15 @@ SPDX-License-Identifier: Apache-2.0
   Part of the Zeta23 formalization of the paper
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideB.Concrete
-import Zeta23.Taper
-import Zeta23.Taper.Norms
-import Zeta23.Poisson
-import Zeta23.PiFacts
+module
+
+public import Zeta23.PrimeSideB.Concrete
+public import Zeta23.Taper
+public import Zeta23.Taper.Norms
+public import Zeta23.Poisson
+public import Zeta23.PiFacts
+
+
 
 /-!
 # Bridge: the concrete taper data satisfy the abstract prime-side hypotheses `LocalHyps`
@@ -33,6 +37,8 @@ of test-family facts [eq:psidef], [eq:psiints], [eq:abdef], [eq:gbounds], [eq:Ph
   `cϱ := P.crho = c_ϱ` [eq:phinorms]; hence `localHypsEventually : LocalHypsEventually P.crho P`;
 (The instantiation `Params.toSetting / localFun` itself lives in `Zeta23/PrimeSideB/Concrete.lean`.)
 -/
+
+@[expose] public section
 
 noncomputable section
 

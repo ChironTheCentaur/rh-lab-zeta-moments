@@ -29,9 +29,14 @@ NOTE u_ρ u_ρᵀ (Matrix.vecMulVec u u), NOT u_ρ u_ρ*: the u_ρ = (φ̂(γ_ρ
 for off-line zeros and the paper's E is complex-symmetric termwise; Hermitian-ness of the
 total (from the ρ ↦ 1−ρ̄ symmetry) is taken as the hypothesis hE.
 -/
-import Zeta23.LinAlg.Sylvester
-import Mathlib.Analysis.Normed.Group.InfiniteSum
-import Mathlib.Topology.Algebra.InfiniteSum.Real
+module
+
+public import Zeta23.LinAlg.Sylvester
+public import Mathlib.Analysis.Normed.Group.InfiniteSum
+public import Mathlib.Topology.Algebra.InfiniteSum.Real
+
+
+@[expose] public section
 
 noncomputable section
 

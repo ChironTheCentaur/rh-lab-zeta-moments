@@ -26,9 +26,14 @@ and 1/g = (1+min(τ−T,2T−τ))² ≤ (1+(τ−T))², (1+(2T−τ))², (1+h+|�
   ψ(r) ≤ (c/w)/r², ∫_{(Δ,∞)}ψ² ≤ min(8L, (c/w)²/(3Δ³)), log T ≤ 2l).
 Budget: |𝓔₁| ≤ C(c_ϱ)·L²B²(L² + L l) ≤ C·L³B² l (L = λl ≤ l).
 -/
-import Zeta23.PrimeSideA.EndsCore
-import Zeta23.Defs.LeafIntegrals
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Zeta23.PrimeSideA.EndsCore
+public import Zeta23.Defs.LeafIntegrals
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+
+@[expose] public section
 
 noncomputable section
 

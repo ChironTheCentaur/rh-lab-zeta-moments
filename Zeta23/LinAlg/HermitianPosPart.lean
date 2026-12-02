@@ -17,7 +17,11 @@ were produced first, as a self-contained development (namespace `RHLinalg`) acco
 like all Lean code in this repository, written by Claude, under the direction of the paper's authors — and are
 incorporated here unchanged; they have no upstream outside this project (see README § Provenance and attribution).
 -/
-import Zeta23.LinAlg.PosIndex
+module
+
+public import Zeta23.LinAlg.PosIndex
+
+
 
 /-!
 # Positive and negative parts of a Hermitian matrix
@@ -32,6 +36,8 @@ This is equivalent to the CFC `Q⁺`/`Q⁻` via `Matrix.IsHermitian.cfc_eq`, but
 the direct spectral construction keeps the eigenvalue bookkeeping explicit,
 which is what the rank–trace proof needs.
 -/
+
+@[expose] public section
 
 noncomputable section
 

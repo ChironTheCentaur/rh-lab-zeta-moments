@@ -16,8 +16,13 @@ The paper: "Fix once and for all a nondecreasing function ϱ ∈ C³(ℝ) with �
 [1,∞)" [subsec:family]. Mathlib's Real.smoothTransition is such a function (even C^∞), so the
 headline theorems need not quantify over ϱ.
 -/
-import Zeta23.Defs
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+module
+
+public import Zeta23.Defs
+public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+
+
+@[expose] public section
 
 noncomputable section
 

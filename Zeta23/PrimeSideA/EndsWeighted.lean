@@ -18,7 +18,12 @@ Substrate for the 𝓔₂ bound [lem:ends], shared with EndsNu.lean (the
 ψ-weighted ν integrals, and the grid-domination lemmas reducing Σ_{k<d} ψ(τ−τ_k) to
 Σ_{j<d} ψ(Δ + jh), Δ = dist(τ, I).
 -/
-import Zeta23.PrimeSideA.EndsCore
+module
+
+public import Zeta23.PrimeSideA.EndsCore
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/CarlsonPower.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.Carlson
+module
+
+public import LeanClassics.Carlson
+
+
 
 /-!
 # A power saving in the zero-density estimate, with explicit constants
@@ -31,6 +35,8 @@ constant `divC κ` is astronomically large (`log₁₀ divC(1/16) ≈ 8.9·10⁴
 count only at enormous heights. Published explicit bounds (Kadiri–Lumley–Ng 2018, Simonič 2019,
 Chourasiya 2024) are far sharper; see `explicit-carlson-2026-10-28/TABLE.md`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology Asymptotics
 

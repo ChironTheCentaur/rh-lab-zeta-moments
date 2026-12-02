@@ -18,11 +18,16 @@ neg_one_lt_mu_zero/deriv_bound (Zeta23/GammaFacts/Mu.lean, via the digamma
 partial-fraction series), stirling (Zeta23/GammaFacts/StirlingVert.lean, C = 20/2π),
 int_mu/int_mu_sq (Zeta23/GammaFacts/IntMu.lean, from stirling + FTC).
 -/
-import Zeta23.Hypotheses
-import Zeta23.GammaFacts
-import Zeta23.GammaFacts.Mu
-import Zeta23.GammaFacts.IntMu
-import Zeta23.GammaFacts.StirlingVert
+module
+
+public import Zeta23.Hypotheses
+public import Zeta23.GammaFacts
+public import Zeta23.GammaFacts.Mu
+public import Zeta23.GammaFacts.IntMu
+public import Zeta23.GammaFacts.StirlingVert
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/DivisorFourth.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.InghamReduction
-import LeanClassics.SquaredDivisorLSeries
-import LeanClassics.DivisorHarmonic
+module
+
+public import ZetaMomentsFC.InghamReduction
+public import LeanClassics.SquaredDivisorLSeries
+public import LeanClassics.DivisorHarmonic
+
+
 
 /-!
 # Rung 2: Fourth-moment divisor harmonic sum `∑_{n ≤ N} d(n)² / n`
@@ -27,6 +31,8 @@ Proves `InghamR2.divisorSqHarmonicAsymp : InghamR1.DivisorSqHarmonicAsymp`:
 5. Substituting the `H d₄` asymptotic, `SquarefreeCount.tail_le` (`∑ μ(k)/k² = 6/π² + O(1/N)`),
    and convergence of `∑ (log k)^m / k²` gives `(1/24)(6/π²)(log N)⁴ + O((log N)³)`.
 -/
+
+@[expose] public section
 
 open Real Finset ArithmeticFunction
 open scoped ArithmeticFunction.zeta ArithmeticFunction.Moebius ArithmeticFunction.sigma

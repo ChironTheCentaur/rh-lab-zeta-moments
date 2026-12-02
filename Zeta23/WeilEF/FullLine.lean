@@ -19,7 +19,12 @@ left side is folded onto the right by the functional equation and t ↦ −t), a
 over |γ| < R_j converge to the absolutely convergent tsum (EF_zero_sum_summable).  The
 resulting statement is consumed by Zeta23/WeilEF/Main.lean.
 -/
-import Zeta23.WeilEF.Contour
+module
+
+public import Zeta23.WeilEF.Contour
+
+
+@[expose] public section
 
 noncomputable section
 

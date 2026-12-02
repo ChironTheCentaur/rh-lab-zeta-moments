@@ -36,14 +36,19 @@ Counting functions (Zeta23/Statement.lean): Ncount T₁ T₂ = N(T₁,T₂) with
 riemannZeta), N0star = N₀* (on the line, distinct), N0simple = N₀ˢ (on the line, simple), Ndist = N_d
 (distinct), all over nontrivial zeros ρ (ζ ρ = 0, 0 < Re ρ < 1) with T₁ < Im ρ ≤ T₂.
 -/
-import Zeta23.Main
-import Zeta23.Defs.Profile
-import Zeta23.PrimeSideB.Final
-import Zeta23.MV
-import Zeta23.MV.Final
-import Zeta23.GammaFacts.Complete
-import Zeta23.RvM.Statement
-import Zeta23.WeilEF.Main
+module
+
+public import Zeta23.Main
+public import Zeta23.Defs.Profile
+public import Zeta23.PrimeSideB.Final
+public import Zeta23.MV
+public import Zeta23.MV.Final
+public import Zeta23.GammaFacts.Complete
+public import Zeta23.RvM.Statement
+public import Zeta23.WeilEF.Main
+
+
+@[expose] public section
 
 open Filter
 

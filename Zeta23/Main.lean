@@ -16,19 +16,24 @@ Instantiates the abstract §6 assembly (Zeta23.Assembly, over an arbitrary ZeroC
 nontrivial zeros of Mathlib's riemannZeta (Zeta23.zetaZeros), and performs the λ → 1⁻ and
 dyadic-summation wrappers. See Zeta23/Statement.lean for the definitions being talked about.
 -/
-import Zeta23.Statement.Seam
-import Zeta23.Assembly
-import Zeta23.Hypotheses.GzGp
-import Zeta23.Statement.SeamClosed
-import Zeta23.Defs.Profile
-import Zeta23.Taper.Params
-import Zeta23.Tail
-import Zeta23.Tail.Package
-import Zeta23.ZeroSide
-import Zeta23.Poisson
-import Zeta23.PrimeSideTemp
-import Zeta23.ExplicitFormula.Bridge
-import Zeta23.Chebyshev
+module
+
+public import Zeta23.Statement.Seam
+public import Zeta23.Assembly
+public import Zeta23.Hypotheses.GzGp
+public import Zeta23.Statement.SeamClosed
+public import Zeta23.Defs.Profile
+public import Zeta23.Taper.Params
+public import Zeta23.Tail
+public import Zeta23.Tail.Package
+public import Zeta23.ZeroSide
+public import Zeta23.Poisson
+public import Zeta23.PrimeSideTemp
+public import Zeta23.ExplicitFormula.Bridge
+public import Zeta23.Chebyshev
+
+
+@[expose] public section
 
 open Filter Topology
 

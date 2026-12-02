@@ -26,9 +26,14 @@ F(2T) − F(T) = T·ell1(T)/(2π) holds exactly, so zeta23's dyadic Stirling est
 
 The statement uses only Mathlib's `riemannZeta`, `analyticOrderAt` and `finsum`.
 -/
-import Zeta23.RvM.Statement
-import Zeta23.RvM.Backlund
-import Zeta23.GammaFacts.Complete
+module
+
+public import Zeta23.RvM.Statement
+public import Zeta23.RvM.Backlund
+public import Zeta23.GammaFacts.Complete
+
+
+@[expose] public section
 
 open Filter Complex
 open Zeta23 Zeta23.RvM

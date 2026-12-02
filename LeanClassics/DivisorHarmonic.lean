@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DivisorHarmonic.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.SquarefreeHarmonic
+module
+
+public import LeanClassics.SquarefreeHarmonic
+
+
 
 /-!
 # `∑_{n ≤ N} d(n)/n = (1/2) log² N + O(log N)`
@@ -19,6 +23,8 @@ Proof. `∑_{n ≤ N} d(n)/n = ∑_{a ≤ N} H(⌊N/a⌋)/a` (`SquarefreeHarmoni
 `log(N + 1) ≤ H(N) ≤ 1 + log N` gives `(log N)²/2 ≤ A(N) ≤ (log N)²/2 + log N`
 (`logSum_bounds`).
 -/
+
+@[expose] public section
 
 open Real Finset
 

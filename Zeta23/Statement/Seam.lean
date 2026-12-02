@@ -20,12 +20,17 @@ Zeta23/Statement/Seam.lean — discharging the ζ-seam obligations of Zeta23.Zet
 reflect_zero / mult_reflect (functional equation + conjugation) are proved elsewhere in the
 repository.
 -/
-import Zeta23.Statement
-import Mathlib.Analysis.Complex.CauchyIntegral
-import Mathlib.Analysis.Complex.ReImTopology
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.LinearAlgebra.Complex.FiniteDimensional
-import Mathlib.NumberTheory.LSeries.Nonvanishing
+module
+
+public import Zeta23.Statement
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.Complex.ReImTopology
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.LinearAlgebra.Complex.FiniteDimensional
+public import Mathlib.NumberTheory.LSeries.Nonvanishing
+
+
+@[expose] public section
 
 open Complex Set Filter Topology
 

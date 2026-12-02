@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/ZetaRealBounds.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+
 
 /-!
 # For real `σ > 1`, `1/(σ − 1) ≤ ζ(σ) ≤ σ/(σ − 1)`
@@ -17,6 +21,8 @@ Proof. Mathlib's `ZetaAsymptotics.termTSum_of_lt` gives
 `T(σ) = ∑_{n ≥ 1} ∫_n^{n+1} (x − n) x^{−σ−1} dx`. Each integrand is between `0` and `x^{−σ−1}`,
 so `0 ≤ T(σ) ≤ ∫_1^∞ x^{−σ−1} dx = 1/σ`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology ZetaAsymptotics
 

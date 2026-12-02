@@ -27,15 +27,20 @@ Contents:
     the strip);
   • zeta_reflect_zero, zeta_mult_reflect : the ZetaSeam field shapes.
 -/
-import Zeta23.Statement
-import Mathlib.Analysis.Normed.Module.Connected
-import Mathlib.Analysis.Analytic.Uniqueness
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
-import Mathlib.Analysis.Calculus.Deriv.Star
-import Mathlib.Analysis.Complex.CauchyIntegral
-import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+module
+
+public import Zeta23.Statement
+public import Mathlib.Analysis.Normed.Module.Connected
+public import Mathlib.Analysis.Analytic.Uniqueness
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
+public import Mathlib.Analysis.Calculus.Deriv.Star
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
+
+
+@[expose] public section
 
 open Complex
 open scoped ComplexConjugate

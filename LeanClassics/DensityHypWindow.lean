@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityHypWindow.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.DensityHypLines
+module
+
+public import LeanClassics.DensityHypLines
+
+
 
 /-!
 # Lindelöf bounds the mollified mean square in every window
@@ -22,6 +26,8 @@ With `N = ⌈T⌉₊`, `T₀ = 3T/2`, `W = T` and the window `[T − 7, 2T + 7]`
 * `Nsigma_dyadic_le`: the same hypotheses give `N(σ; T, 2T) ≤ C T^{2(1−σ)+ε}` for `T ≥ T₁`
   (`Nsigma_window_le` with `κ = ε/16`).
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter MeasureTheory
 

@@ -11,7 +11,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.MV.Spacing
+module
+
+public import Zeta23.MV.Spacing
+
+
 
 /-!
 # MV step 1 — the quadratic-form bound `U ≤ 73 V` (arXiv:2203.14950 Thm 1.2 shape)
@@ -20,6 +24,8 @@ import Zeta23.MV.Spacing
 Cauchy–Schwarz `U² ≤ V·W`; `W = S + T` (diagonal/off-diagonal of the expanded square);
 `S ≤ 27V` (σ=4 spacing); `T ≤ 72U` (two-point lemma); the quadratic inequality gives `U ≤ 73V`.
 -/
+
+@[expose] public section
 
 noncomputable section
 open Real Finset

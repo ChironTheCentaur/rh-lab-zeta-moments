@@ -24,10 +24,15 @@ threshold suffices; no threshold is needed), together with continuity of
 Key inequalities: (1+|τ|)² ≤ 5(1/4+τ²) (so 1/|s| ≤ √5/(1+|τ|) for s = ½+iτ),
 |X^s − 1| ≤ √X + 1 ≤ 2√X, and 5/(2π) + 2√5/π < 3.
 -/
-import Zeta23.Defs
-import Zeta23.Hypotheses
-import Zeta23.Chebyshev
-import Mathlib.Analysis.Real.Pi.Bounds
+module
+
+public import Zeta23.Defs
+public import Zeta23.Hypotheses
+public import Zeta23.Chebyshev
+public import Mathlib.Analysis.Real.Pi.Bounds
+
+
+@[expose] public section
 
 namespace Zeta23
 

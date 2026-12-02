@@ -14,8 +14,12 @@ SPDX-License-Identifier: Apache-2.0
   Part of the Zeta23 formalization of the paper
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 -/
-import Zeta23.PrimeSideB.Traces
-import Zeta23.PrimeSideA.Bridge
+module
+
+public import Zeta23.PrimeSideB.Traces
+public import Zeta23.PrimeSideA.Bridge
+
+
 
 /-!
 # [thm:traces], final form: `P.Valid → PaperInputs Z → ThmTracesHyp P Z`
@@ -23,6 +27,8 @@ Three lines combining `Traces.lean` (the instantiated assembly, taking the
 taper facts as `LocalHypsEventually`) with `Bridge.lean` (which proves them).  Kept in its own file
 so that `Traces.lean` does not depend on the Taper/Poisson tree.
 -/
+
+@[expose] public section
 
 noncomputable section
 

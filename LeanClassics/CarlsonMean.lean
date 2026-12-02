@@ -4,8 +4,12 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/CarlsonMean.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.CarlsonPower
-import LeanClassics.DensityExplicit
+module
+
+public import LeanClassics.CarlsonPower
+public import LeanClassics.DensityExplicit
+
+
 
 /-!
 # The power saving with a polynomial constant: the divisor bound replaced by `∑ d(n)² n^{−s} ≤ ζ(s)⁴`
@@ -26,6 +30,8 @@ import LeanClassics.DensityExplicit
 The exponent is unchanged (`1 − κ²`); only the constant improves. Published explicit bounds remain far sharper
 (`explicit-carlson-2026-10-28/TABLE.md`).
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology Asymptotics MeasureTheory
 open scoped Pointwise

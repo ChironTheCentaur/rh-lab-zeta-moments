@@ -15,8 +15,12 @@ Part of the Zeta23 formalization of
   "More than two thirds of the zeros of the Riemann zeta function lie on the critical line".
 Imported by PrimeSideA.lean.
 -/
-import Zeta23.PrimeSideA.Basic
-import Zeta23.PrimeSideA.CrossMuPCore
+module
+
+public import Zeta23.PrimeSideA.Basic
+public import Zeta23.PrimeSideA.CrossMuPCore
+
+
 
 /-!
 # [prop:cross] (i):  `𝓜[μ, P_X] ≪ l √X`   (the paper §5.4)
@@ -36,6 +40,8 @@ lands on `Φ²`, `Φ ∈ C¹`); Fubini swap; IBP in `τ` on `μ(τ)·(Φ²)′(�
 finishes.  Inputs: `LocalHyps` (Φ ∈ C¹, Φ even, ∫Φ² = 2πbL, b ≤ a ≤ 1, l ≥ 1), H-Γ (`smooth`,
 `deriv_bound`, via `mu_abs_le_l`), H-cheb (`cheb1c`).
 -/
+
+@[expose] public section
 
 noncomputable section
 

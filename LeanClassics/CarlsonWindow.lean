@@ -4,10 +4,14 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/CarlsonWindow.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.CarlsonMV
-import LeanClassics.DensityHypJensen
-import LeanClassics.DensityMeanSquare
-import LeanClassics.DivisorBound
+module
+
+public import LeanClassics.CarlsonMV
+public import LeanClassics.DensityHypJensen
+public import LeanClassics.DensityMeanSquare
+public import LeanClassics.DivisorBound
+
+
 
 /-!
 # The mollified mean square `∫ |ζ M_X − 1|²` over a window is `o(T)`, unconditionally
@@ -28,6 +32,8 @@ theorem (Titchmarsh ch. IX, mollifier method), in its qualitative `o(T)` form.
 * `fN_window_small`: for `σ₁ > 1/2` and `η > 0`, for all large `X` there is `T₁` with
   `∫_{T−7}^{2T+7} |f_X(σ' + iu)|² du ≤ η T` for every `T ≥ T₁` and `σ' ∈ [σ₁, 11]`.
 -/
+
+@[expose] public section
 
 open Complex Real Set Filter Topology MeasureTheory
 open scoped ArithmeticFunction.Moebius

@@ -7,7 +7,11 @@ The formal-conjectures definition `moment` and the statements of `moment_isEquiv
 file are copied verbatim from google-deepmind/formal-conjectures, FormalConjectures/Paper/RiemannZetaMoments.lean at
 commit ea8e3e19 (Copyright The Formal Conjectures Authors, Apache License, Version 2.0).
 -/
-import LeanClassics.ZetaSecondMoment
+module
+
+public import LeanClassics.ZetaSecondMoment
+
+
 
 /-!
 # Hardy–Littlewood (1918) in formal-conjectures' wording
@@ -25,6 +29,8 @@ Proof. lean_classics' `ZetaSecondMoment.integral_norm_sq_zeta_half_isEquivalent`
 theorem). Multiply both sides by `1/T` (`IsEquivalent.mul` with the reflexive `1/T ∼ 1/T`) and use
 `(1/T)(T log T) = log T` for `T > 0`. The integrands agree because `I * t = t * I` and `2 * 1 = 2`.
 -/
+
+@[expose] public section
 
 open Complex Filter Real
 open scoped Asymptotics Nat

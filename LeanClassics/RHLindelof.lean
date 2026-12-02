@@ -18,8 +18,13 @@ circles (from Mathlib's three-lines theorem via z = e^w) gives |J| ≪ (log t)^�
 with |ζ(it)| ≪ |t|^{1/2} log|t| on the left (the functional equation, `Lindelof`), then gives
 |ζ(1/2 + it)| ≪ |t|^{2δ + ε} log|t|.
 -/
-import LeanClassics.Lindelof
-import Zeta23.FromPNTPlus.StrongPNTPrefix
+module
+
+public import LeanClassics.Lindelof
+public import Zeta23.FromPNTPlus.StrongPNTPrefix
+
+
+@[expose] public section
 
 open Complex Real Set Filter Topology
 

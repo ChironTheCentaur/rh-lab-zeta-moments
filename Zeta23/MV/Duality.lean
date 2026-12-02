@@ -11,9 +11,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.MV.Spacing
-import Zeta23.MV
-import Zeta23.LinAlg.HermitianPosPart
+module
+
+public import Zeta23.MV.Spacing
+public import Zeta23.MV
+public import Zeta23.LinAlg.HermitianPosPart
+
+
 
 /-!
 # MV step 4 — spectral reduction: `eigen_bound` ⇒ `MVDiag 13` ⇒ `∃ C, MVHilbert C`
@@ -27,6 +31,8 @@ substituting `y_r := x_r/√δ_r` lands exactly on `MVDiag 13` (the literature /
 Montgomery–Vaughan weighted Hilbert inequality, Zeta23/MV.lean), and polarization
 `exists_MVHilbert_of_diag` yields the bilinear H-MV of `Hypotheses.lean`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

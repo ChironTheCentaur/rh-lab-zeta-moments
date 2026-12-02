@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/DensityExplicit.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.ZeroDensityAlmostAll
-import LeanClassics.RvMExplicit
-import LeanClassics.ZetaRealBounds
+module
+
+public import LeanClassics.ZeroDensityAlmostAll
+public import LeanClassics.RvMExplicit
+public import LeanClassics.ZetaRealBounds
+
+
 
 /-!
 # An explicit zero-density bound on a box `[1/2 + δ, 1) × (T, 2T]`
@@ -36,6 +40,8 @@ The constants are crude: Kadiri–Lumley–Ng (2018) and Chourasiya (2024) have 
 with Ingham's and Carlson's exponents (see `explicit-density-2026-10-28/PLAN.md`). What is new is that
 this one is checked by the Lean kernel.
 -/
+
+@[expose] public section
 
 open Complex Real Set MeasureTheory
 open Zeta23 LeanClassics.RvM

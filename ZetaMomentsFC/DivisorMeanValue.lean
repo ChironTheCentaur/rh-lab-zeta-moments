@@ -4,9 +4,13 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/DivisorMeanValue.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.InghamReduction
-import LeanClassics.SquaredDivisorLSeries
-import LeanClassics.ZetaSecondMoment
+module
+
+public import ZetaMomentsFC.InghamReduction
+public import LeanClassics.SquaredDivisorLSeries
+public import LeanClassics.ZetaSecondMoment
+
+
 
 /-!
 # Rung 3a: Divisor-sum bound and Montgomery–Vaughan mean value for `divPoly`
@@ -15,6 +19,8 @@ Proves:
 * `sum_sigma_zero_sq_le`: `∑_{1 ≤ n ≤ N} d(n)² ≤ N (1 + log N)³` for `N ≥ 1`.
 * `divisorDirichletMeanValue`: `InghamR1.DivisorDirichletMeanValue` with `C = 52`.
 -/
+
+@[expose] public section
 
 open Complex Real Finset ArithmeticFunction
 open scoped ArithmeticFunction.zeta ArithmeticFunction.sigma ArithmeticFunction.omega

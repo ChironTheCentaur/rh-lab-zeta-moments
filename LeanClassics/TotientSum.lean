@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/lean_classics/LeanClassics/TotientSum.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import LeanClassics.SquarefreeCount
+module
+
+public import LeanClassics.SquarefreeCount
+
+
 
 /-!
 # `∑_{n ≤ N} φ(n) = 3N²/π² + O(N log N)`
@@ -18,6 +22,8 @@ Proof. Möbius inversion of `∑_{d ∣ n} φ(d) = n` (Mathlib's `Nat.sum_totien
 errors is at most `(N/2)(1 + log N)` (Mathlib's `harmonic_le_one_add_log`), and
 `(N²/2) |6/π² − ∑_{a ≤ N} μ(a)/a²| ≤ N/2` (`SquarefreeCount.tail_le`).
 -/
+
+@[expose] public section
 
 open Real Finset ArithmeticFunction
 open scoped ArithmeticFunction.Moebius

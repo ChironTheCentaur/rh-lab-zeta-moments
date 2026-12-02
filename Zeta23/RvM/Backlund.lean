@@ -27,12 +27,17 @@ for non-ordinate heights and assembles RvM.main from GammaFacts.int_mu + the two
   (‖ζ − 1‖ ≤ π²/6 − 1 < 1 there, Zeta23.RvM.norm_riemannZeta_sub_one_le), and
   |arg ζ(2+it)| ≤ π/2 since Re ζ(2+it) > 0.
 -/
-import Zeta23.RvM.ZetaGrowth
-import Zeta23.RvM.BacklundDefs
-import Zeta23.RvM.ReZeroCount
-import Zeta23.Statement
-import Zeta23.FromPNTPlus.StrongPNTPrefix
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Zeta23.RvM.ZetaGrowth
+public import Zeta23.RvM.BacklundDefs
+public import Zeta23.RvM.ReZeroCount
+public import Zeta23.Statement
+public import Zeta23.FromPNTPlus.StrongPNTPrefix
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+
+@[expose] public section
 
 open Complex Set MeasureTheory Real intervalIntegral
 

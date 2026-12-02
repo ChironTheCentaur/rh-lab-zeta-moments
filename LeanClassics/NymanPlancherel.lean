@@ -21,9 +21,14 @@ with the pointwise transform: as tempered distributions `𝓕 F = 𝓕 (F as a d
 integrals against every such `g` agree almost everywhere (`ae_eq_of_integral_contDiff_smul_eq`), and
 the isometry gives the identity. The Mellin form substitutes `x = e^{−u}` (`mellin_eq_fourier`).
 -/
-import Mathlib.Analysis.Fourier.LpSpace
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
-import Mathlib.Analysis.MellinInversion
+module
+
+public import Mathlib.Analysis.Fourier.LpSpace
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+public import Mathlib.Analysis.MellinInversion
+
+
+@[expose] public section
 
 open MeasureTheory FourierTransform Complex Set
 open scoped ContDiff

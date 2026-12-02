@@ -32,9 +32,14 @@ Side conditions: the paper fixes `1 ≤ w ≤ L/8` [eq:wrange].  Generic lemmas 
 hypothesis they need (`0 < w`, `2w ≤ L`, …); the `Params` versions uniformly assume
 `hP : P.Valid` (gives `1 ≤ w`, `TaperProfile ϱ`) and `hwL : 8 * P.w ≤ P.L T` ([eq:wrange]).
 -/
-import Zeta23.Taper.Params
-import Zeta23.Taper.Decay
-import Zeta23.Taper.Fourier
+module
+
+public import Zeta23.Taper.Params
+public import Zeta23.Taper.Decay
+public import Zeta23.Taper.Fourier
+
+
+@[expose] public section
 
 open Complex MeasureTheory Real Set Filter Topology
 open scoped FourierTransform

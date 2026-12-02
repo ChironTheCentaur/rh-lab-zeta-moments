@@ -11,7 +11,12 @@ From the Euler–Maclaurin form (`riemannZeta0` with N = 1, PrimeNumberTheoremAn
   ζ(s) = 1 − 1/(1 − s) − 1/2 + s ∫_1^∞ (⌊x⌋ + 1/2 − x) x^{−s−1} dx   (Re s > 0, s ≠ 1),
 and |⌊x⌋ + 1/2 − x| ≤ 1/2 bounds the last term by σ · (1/2) · (1/σ) = 1/2 at s = σ.
 -/
-import Zeta23.FromPNTPlus.ZetaBounds
+module
+
+public import Zeta23.FromPNTPlus.ZetaBounds
+
+
+@[expose] public section
 
 open Complex MeasureTheory Set
 

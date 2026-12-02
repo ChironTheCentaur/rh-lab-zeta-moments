@@ -16,7 +16,12 @@ Zeta23/PrimeSideA/Ends.lean.
 Substrate: Zeta23/PrimeSideA/EndsWeighted.lean; 1-D estimates N1/N2 from
 Zeta23/PrimeSideA/EndsNu.lean.
 -/
-import Zeta23.PrimeSideA.EndsNu
+module
+
+public import Zeta23.PrimeSideA.EndsNu
+
+
+@[expose] public section
 
 noncomputable section
 

@@ -11,8 +11,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.MV.Eigen
-import Zeta23.MV.Duality
+module
+
+public import Zeta23.MV.Eigen
+public import Zeta23.MV.Duality
+
+
 
 /-!
 # The Montgomery–Vaughan weighted Hilbert inequality
@@ -21,6 +25,8 @@ import Zeta23.MV.Duality
 `Duality.lean` turns it into `MVDiag 13` and, via polarization (`Zeta23/MV.lean`), into the
 bilinear `∃ C > 0, MVHilbert C` of `Hypotheses.lean` (C = 26) — discharging `PaperInputs.MV`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

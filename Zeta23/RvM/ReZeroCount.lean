@@ -18,10 +18,15 @@ Route: g(z) := (ζ(z+iT) + ζ(z−iT))/2 is analytic away from 1 ± iT and equal
 apply the ported PNT+ ZerosBound (r = 0.8, R = 0.9) with zeta_growth_right on both summands.
 Used by Zeta23/RvM/Backlund.lean for backlund_horizontal.
 -/
-import Zeta23.RvM.BacklundDefs
-import Zeta23.RvM.ZetaGrowth
-import Zeta23.RvM.LocalCount
-import Zeta23.ZetaReflect
+module
+
+public import Zeta23.RvM.BacklundDefs
+public import Zeta23.RvM.ZetaGrowth
+public import Zeta23.RvM.LocalCount
+public import Zeta23.ZetaReflect
+
+
+@[expose] public section
 
 open Complex Set Metric
 

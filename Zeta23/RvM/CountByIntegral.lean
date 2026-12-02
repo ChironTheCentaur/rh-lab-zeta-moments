@@ -24,8 +24,13 @@ multiplicity zeroMult = analyticOrderAt ζ. Ingredients (all proved here from Ma
    and, by Λ(1−s) = Λ(s), for Re s ≤ 0; hence {Λ = 0} = nontrivial zeros of ζ exactly.
  • Zeta23.Analytic.rectangleIntegral'_mul_logDeriv (weighted argument principle, g ≡ 1).
 -/
-import Zeta23.Analytic.RectangleLogDeriv
-import Zeta23.Statement.SeamClosed
+module
+
+public import Zeta23.Analytic.RectangleLogDeriv
+public import Zeta23.Statement.SeamClosed
+
+
+@[expose] public section
 
 open Complex Set Topology Filter Real
 

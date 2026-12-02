@@ -11,8 +11,12 @@ Released under Apache 2.0 license as described in the file LICENSE.
 SPDX-License-Identifier: Apache-2.0
 -/
 
-import Zeta23.MV.Quadratic
-import Zeta23.MV.EigenIdentity
+module
+
+public import Zeta23.MV.Quadratic
+public import Zeta23.MV.EigenIdentity
+
+
 
 /-!
 # MV steps 2–3 — the Preissmann–Lévêque eigen-identity and the eigenvalue bound
@@ -24,6 +28,8 @@ import Zeta23.MV.EigenIdentity
   eigenvector and inserting `spacing_sq` (≤ 9) and `Uform_le` (≤ 73):
   `μ² ≤ 9 + 2·73 = 155 ≤ 13²`.
 -/
+
+@[expose] public section
 
 noncomputable section
 open Real Finset Complex

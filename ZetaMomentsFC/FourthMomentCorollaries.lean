@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/FourthMomentCorollaries.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.Ingham
+module
+
+public import ZetaMomentsFC.Ingham
+
+
 
 /-!
 # Corollaries of Ingham's fourth moment
@@ -32,6 +36,8 @@ Paley–Zygmund inequality (`pz_measure`): `(∫ f − a T)² ≤ meas {f ≥ a}
 `2λ f ≤ λ² + f²` on `{f ≥ a}` with `λ = D / meas {f ≥ a}`. The third-moment bound is the same pointwise inequality
 `2λ Z³ ≤ λ² Z² + Z⁴` with `λ = L^{3/2}`.
 -/
+
+@[expose] public section
 
 open Complex Filter Real MeasureTheory Set
 open scoped Asymptotics Nat

@@ -14,7 +14,12 @@ SPDX-License-Identifier: Apache-2.0
 Zeta23/Defs/Counting.lean — elementary counting facts for an abstract ZeroConfig.
 [eq:trivialchain] at the abstract level; Statement.lean transfers it to ζ.
 -/
-import Zeta23.Defs
+module
+
+public import Zeta23.Defs
+
+
+@[expose] public section
 
 open Set
 

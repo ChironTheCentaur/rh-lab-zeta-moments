@@ -4,7 +4,11 @@ as described in the file LICENSE.
 Authors: ChironTheCentaur
 Source: problems/zeta_moments_fc/ZetaMomentsFC/RamanujanDivisorSq.lean in ChironTheCentaur/rh-lab (a private research repository) at commit 988708cc11121fb569f9f576e88db2c42031343c.
 -/
-import ZetaMomentsFC.DivisorFourth
+module
+
+public import ZetaMomentsFC.DivisorFourth
+
+
 
 /-!
 # Ramanujan (1916): `∑_{n ≤ N} d(n)² = (1/π²) N (log N)³ + O(N (log N)²)`
@@ -27,6 +31,8 @@ Proof. Write `S f M = ∑_{1 ≤ m ≤ M} f(m)`.
 4. Expanding the cube, `∑ μ(k)/k² = 6/π² + O(1/N)` (`SquarefreeCount.tail_le`) and the convergent series
    `∑ (log k)^m / k²` give the main term `(1/π²) N (log N)³` with error `O(N (log N + 1)²)`.
 -/
+
+@[expose] public section
 
 open Real Finset ArithmeticFunction Filter
 open scoped ArithmeticFunction.zeta ArithmeticFunction.Moebius ArithmeticFunction.sigma Asymptotics

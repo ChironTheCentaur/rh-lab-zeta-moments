@@ -44,20 +44,9 @@ sources:
   id: arXiv:2602.04022
   type: paper
   location: arXiv:2602.04022 (2026), §3.4.5
-  relationship: formalizes
+  relationship: background
   author_endorsement: not-contacted
-  note: Survey source for FormalConjectures/Paper/RiemannZetaMoments.lean.
-- title: Zeta23 and PrimeNumberTheoremAnd analytic number theory modules
-  authors:
-  - Alex Kontorovich
-  - Terence Tao
-  - Anthropic PBC
-  type: repository
-  location: Adapted Zeta23/ and FromPNTPlus/ modules included in this repository
-  relationship: adapts
-  author_endorsement: not-contacted
-  note: Provides Montgomery–Vaughan mean-value bounds (Zeta23/MV/), Stirling estimates, and analytic zeta
-    infrastructure.
+  note: Expository survey framing Riemann zeta moments cited in FormalConjectures/Paper/RiemannZetaMoments.lean.
 completeness:
   scope: partial
   note: Proves both solved cases (k = 1 Hardy–Littlewood and k = 2 Ingham) in FormalConjectures/Paper/RiemannZetaMoments.lean.
@@ -85,14 +74,15 @@ automation:
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
     formalization, with automated statement-fidelity and axiom checks.
 fidelity:
-  divergences: None relative to FormalConjectures/Paper/RiemannZetaMoments.lean; moment, moment_isEquiv₁,
-    and moment_isEquiv₂ match verbatim.
+  divergences: None relative to FormalConjectures/Paper/RiemannZetaMoments.lean at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8;
+    `moment`, `moment_isEquiv₁`, and `moment_isEquiv₂` match verbatim.
 review:
   status: self-assessed
   reviewers:
   - Skyler Niedzielski
-  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
-    cleanly under Lean 4.35.0, and audited with #print axioms.'
+  notes: 'Both target theorems were checked verbatim against google-deepmind/formal-conjectures at commit
+    ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8, compiled cleanly under Lean 4.35.0, and audited with #print
+    axioms.'
 alignment:
   namespace: RiemannZetaMoments
   statements:
@@ -108,3 +98,15 @@ alignment:
     note: Verbatim match to FormalConjectures.
 acknowledgements: Built on Lean 4, Mathlib, problem statements from google-deepmind/formal-conjectures,
   and adapted analytic number theory infrastructure from PrimeNumberTheoremAnd and Zeta23 (Anthropic PBC).
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/Paper/RiemannZetaMoments.lean
+  relationship: builds-on
+  note: Reproduces `RiemannZetaMoments.moment`, `moment_isEquiv₁`, and `moment_isEquiv₂` verbatim.
+- id: https://github.com/anthropics/zeta-23-lean/tree/e1a4e6508154ea59f030480661590a9fe3018011
+  relationship: adapts
+  note: Adapts a subset of Anthropic PBC's zeta-23-lean (Apache-2.0, `Zeta23/`), ported to Lean v4.35.0
+    / Mathlib `56a005855ea1`, for analytic number theory, explicit-formula, and zeta-function infrastructure.
+- id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/6a380f0c4658c04a420a9eb00b1ed62a1e3fde01
+  relationship: adapts
+  note: Transitively adapts modules from PrimeNumberTheoremAnd (Apache-2.0, tag v4.32.2) included under
+    `Zeta23/FromPNTPlus/` via zeta-23-lean, preserving upstream file notices and commit provenance.

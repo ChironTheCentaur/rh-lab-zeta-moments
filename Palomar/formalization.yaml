@@ -8,7 +8,7 @@ project:
     asymptotic (1/T) ∫_0^T |ζ(1/2 + it)|² dt ~ log T (moment_isEquiv₁); and (2) Ingham''s (1926) fourth-moment
     asymptotic (1/T) ∫_0^T |ζ(1/2 + it)|⁴ dt ~ (1 / (2 π²)) (log T)⁴ (moment_isEquiv₂). The proofs formalize
     approximate functional equations for ζ(s) and ζ(s)², Montgomery–Vaughan mean-value / Hilbert inequality
-    estimates, and divisor-sum asymptotics ∑_{n ≤ X} d(n)² / n ~ (1 / (2 π²)) (log X)⁴ / 4.'
+    estimates, and divisor-sum asymptotics ∑_{n ≤ X} d(n)² / n ~ (1 / (4 π²)) (log X)⁴.'
   authors:
   - Skyler Niedzielski
   license: Apache-2.0

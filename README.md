@@ -31,7 +31,7 @@ Also proved, with no hypotheses: Ramanujan's (1916) main term ∑_{n≤N} d(n)²
 (`RamanujanSq.sum_sigma_zero_sq_isEquiv`, with an O(N log² N) error, not Wilson's O(N^{1/2+ε})), and corollaries
 of the fourth moment in `ZetaMomentsFC.FourthCor` (the integral and dyadic forms of Ingham's asymptotic, bounds on
 the measure of large values of |ζ(1/2+it)|, the existence of large values, and the convexity bound
-∫₀ᵀ |ζ(1/2+it)|³ dt ≪ T (log T)^{5/2}; the sharp (log T)^{9/4} is not known unconditionally and is not claimed).
+∫₀ᵀ |ζ(1/2+it)|³ dt ≪ T (log T)^{5/2}; Heap, Radziwiłł, and Soundararajan established unconditional upper bounds of order T (log T)^{k²} for 0 ≤ k ≤ 2, including k = 3/2 giving T (log T)^{9/4}; the T (log T)^{5/2} bound proved here is the convexity bound obtained from our formalized second and fourth moments).
 
 This package supersedes [rh-lab-zeta-second-moment](https://github.com/ChironTheCentaur/rh-lab-zeta-second-moment),
 which has the second moment alone.

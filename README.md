@@ -59,26 +59,28 @@ unchanged into that repository's main branch.
 
 ## Verify it
 
+At this submitted revision:
+
 ```
 python3 check.py
 ```
 
-It runs `lake exe cache get` and `lake build` (every module), then:
+It verifies every file listed in `MANIFEST.sha256` against the shipped bytes, runs `lake exe cache get` and
+`lake build` (every module in the build closure), and runs `lake env lean AxiomAudit.lean`:
 
-* `AxiomAudit.lean`: 35 `#print axioms` lines (the two moments, Ramanujan's sum, the corollaries and the lemmas named in their proofs). PASS
-  needs every one to report only standard axioms, and the set of reported names to equal the set listed.
-* `PlantedSorry.lean`: a planted `sorry` that the audit must report as `sorryAx`, so the audit is shown able to fail.
-* `controls/ZetaMomentsFCPlant.lean` and `controls/FourthCorPlant.lean`: eleven false variants (wrong constant, wrong
-  power of log, the k = 1 proof reused for k = 2, wrong corollary constants) that must fail at exactly the expected
-  lines, beside the true statements, which must be accepted.
-* `MANIFEST.sha256`: every checked file hashes to the shipped bytes.
+* `AxiomAudit.lean`: 35 `#print axioms` lines matching `AUDIT.txt`. PASS requires every listed declaration to
+  report only standard axioms (`propext`, `Classical.choice`, `Quot.sound`) and the set of reported names to equal
+  the set listed.
+* `MANIFEST.sha256`: every shipped Lean source, audit, Palomar packaging, and Lake manifest/toolchain file hashes
+  to the committed bytes.
 
-It writes `CHECK_RESULT.json` and exits 0 only on PASS.
+It writes `CHECK_RESULT.json` and exits 0 only on PASS. On Windows, clone with `git clone -c core.autocrlf=false`
+(or rely on `.gitattributes`) so line endings match `MANIFEST.sha256`.
 
-Statement fidelity against formal-conjectures itself (needs a clone of it):
+### Historical negative-control & statement-fidelity checks
 
-```
-git clone https://github.com/google-deepmind/formal-conjectures FC
-git -C FC checkout ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8
-python3 -I controls/zeta_moments_fc_fidelity.py FC --self-test
-```
+The earlier planted-`sorry` test (`PlantedSorry.lean`), negative-control mutation suite (`controls/`), and standalone
+fidelity script were executed at the historical pre-Palomar standalone commit `ee6e00e614` of this repository. Those
+intentionally failing Lean control files were removed when packaging this repository for Palomar Registry so the
+submitted tree contains no planted `sorry` or broken control modules; in this revision, statement comparison against
+the challenge declarations is mechanically checked via `Palomar/comparator.json` and `Palomar/Challenge.lean`.
